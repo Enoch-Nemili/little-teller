@@ -1,0 +1,46 @@
+[build-system]
+requires = ["hatchling>=1.24"]
+build-backend = "hatchling.build"
+
+[project]
+name = "little-teller"
+version = "0.1.0"
+description = "A 1.5B language model trained on a laptop to do one bank job, and measured honestly before and after."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.11"
+authors = [{ name = "Enoch Das Nemili" }]
+dependencies = ["dispute-agent @ git+https://github.com/Enoch-Nemili/dispute-agent@v0.1.0", "click>=8.1"]
+
+[project.optional-dependencies]
+mlx = ["mlx-lm>=0.32,<0.33"]
+dev = ["pytest>=8.2", "ruff>=0.4", "mypy>=1.10", "types-pyyaml"]
+
+[project.scripts]
+little-teller = "little_teller.cli:cli"
+
+[tool.hatch.metadata]
+allow-direct-references = true
+
+[tool.hatch.build.targets.wheel]
+packages = ["little_teller"]
+
+[tool.ruff]
+line-length = 180
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "UP", "B", "SIM"]
+ignore = ["E501"]  # the example sentences read better on one line
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.mypy]
+python_version = "3.12"
+ignore_missing_imports = true
+
+[[tool.mypy.overrides]]
+module = ["mlx.*", "mlx_lm.*"]
+follow_imports = "skip"
+ignore_missing_imports = true

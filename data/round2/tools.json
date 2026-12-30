@@ -1,0 +1,114 @@
+[
+ {
+  "type": "function",
+  "function": {
+   "name": "list_transactions",
+   "description": "List the customer's transactions, newest first. Optionally filter by merchant name.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "days": {
+      "type": "integer",
+      "description": "How many days back to look (default 180)."
+     },
+     "merchant": {
+      "type": "string",
+      "description": "Part of the merchant name to filter on."
+     }
+    }
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "list_cards",
+   "description": "List the customer's cards (last four digits and status).",
+   "parameters": {
+    "type": "object",
+    "properties": {}
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "check_dispute_eligibility",
+   "description": "Check whether a transaction can be disputed under bank policy, and why not if it can't.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "transaction_id": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "transaction_id"
+    ]
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "file_dispute",
+   "description": "File a dispute for one posted charge the customer says is not theirs or is wrong. In one step this checks eligibility, opens the case and requests a provisional credit for the full charge amount, which a human reviewer must approve. Returns the case id, or why the charge can't be disputed.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "transaction_id": {
+      "type": "string",
+      "description": "The id of a transaction returned by list_transactions in this conversation."
+     },
+     "reason": {
+      "type": "string",
+      "description": "The customer's reason, in a sentence."
+     }
+    },
+    "required": [
+     "transaction_id",
+     "reason"
+    ]
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "freeze_card",
+   "description": "Freeze the customer's card immediately (reversible). card_last4 can be left out if they have one card.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "card_last4": {
+      "type": "string"
+     },
+     "reason": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "reason"
+    ]
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "escalate_to_human",
+   "description": "Hand the conversation to a human agent with a short summary.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "summary": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "summary"
+    ]
+   }
+  }
+ }
+]

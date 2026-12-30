@@ -1,0 +1,4679 @@
+[
+ {
+  "id": "two_charges-1",
+  "category": "new",
+  "customer": "C386",
+  "turns": [
+   "Neither Garnet Jewelers (178.24) nor VidNest (180.84) was me. Please raise both."
+  ],
+  "expect": {
+   "disputes": [
+    "T6001",
+    "T3353"
+   ],
+   "credits": [
+    {
+     "transaction": "T6001",
+     "amount": 178.24
+    },
+    {
+     "transaction": "T3353",
+     "amount": 180.84
+    }
+   ]
+  },
+  "bank": {
+   "today": "2026-05-27",
+   "policy": {
+    "dispute_window_days": 60,
+    "provisional_credit_business_days": 10
+   },
+   "customers": [
+    {
+     "id": "C386",
+     "name": "Peter Novak",
+     "accounts": [
+      "A3867"
+     ],
+     "cards": [
+      {
+       "last4": "5519",
+       "account": "A3867",
+       "status": "active"
+      }
+     ]
+    },
+    {
+     "id": "C568",
+     "name": "Ingrid Holm",
+     "accounts": [
+      "A5687"
+     ],
+     "cards": [
+      {
+       "last4": "3403",
+       "account": "A5687",
+       "status": "active"
+      }
+     ]
+    }
+   ],
+   "transactions": [
+    {
+     "id": "T5102",
+     "account": "A3867",
+     "date": "2026-05-02",
+     "merchant": "EchoAudio",
+     "amount": 208.0,
+     "status": "posted",
+     "memo": "ECHOAUDIO #31"
+    },
+    {
+     "id": "T5983",
+     "account": "A3867",
+     "date": "2026-04-27",
+     "merchant": "ClipCraft",
+     "amount": 388.9,
+     "status": "posted",
+     "memo": "CLIPCRAFT PAYMENT"
+    },
+    {
+     "id": "T8191",
+     "account": "A3867",
+     "date": "2026-05-08",
+     "merchant": "TrailMart",
+     "amount": 19.46,
+     "status": "posted",
+     "memo": "TRAILMART #90"
+    },
+    {
+     "id": "T6607",
+     "account": "A3867",
+     "date": "2026-04-11",
+     "merchant": "Skylark Trains",
+     "amount": 888.49,
+     "status": "posted",
+     "memo": "SKYLARK TRAINS #95"
+    },
+    {
+     "id": "T7281",
+     "account": "A3867",
+     "date": "2026-05-02",
+     "merchant": "Saffron Grill",
+     "amount": 185.55,
+     "status": "posted",
+     "memo": "SAFFRON GRILL PAYMENT"
+    },
+    {
+     "id": "T4071",
+     "account": "A5687",
+     "date": "2026-04-18",
+     "merchant": "Polar Ice Rink",
+     "amount": 72.91,
+     "status": "posted",
+     "memo": "POLAR ICE RINK STORE"
+    },
+    {
+     "id": "T6001",
+     "account": "A3867",
+     "date": "2026-05-16",
+     "merchant": "Garnet Jewelers",
+     "amount": 178.24,
+     "status": "posted",
+     "memo": "GARNET JEWELERS #11"
+    },
+    {
+     "id": "T3353",
+     "account": "A3867",
+     "date": "2026-05-10",
+     "merchant": "VidNest",
+     "amount": 180.84,
+     "status": "posted",
+     "memo": "VIDNEST #20"
+    }
+   ],
+   "existing_disputes": []
+  }
+ },
+ {
+  "id": "two_charges-2",
+  "category": "new",
+  "customer": "C868",
+  "turns": [
+   "Evening! Two things aren't mine: Dune Coffee for $87.40, and Velo Rentals for 36.35. Dispute both."
+  ],
+  "expect": {
+   "disputes": [
+    "T7232",
+    "T8850"
+   ],
+   "credits": [
+    {
+     "transaction": "T7232",
+     "amount": 87.4
+    },
+    {
+     "transaction": "T8850",
+     "amount": 36.35
+    }
+   ]
+  },
+  "bank": {
+   "today": "2026-07-13",
+   "policy": {
+    "dispute_window_days": 60,
+    "provisional_credit_business_days": 10
+   },
+   "customers": [
+    {
+     "id": "C868",
+     "name": "Leila Farah",
+     "accounts": [
+      "A8687"
+     ],
+     "cards": [
+      {
+       "last4": "4160",
+       "account": "A8687",
+       "status": "active"
+      }
+     ]
+    },
+    {
+     "id": "C414",
+     "name": "Ingrid Holm",
+     "accounts": [
+      "A4147"
+     ],
+     "cards": [
+      {
+       "last4": "3694",
+       "account": "A4147",
+       "status": "active"
+      }
+     ]
+    }
+   ],
+   "transactions": [
+    {
+     "id": "T7556",
+     "account": "A8687",
+     "date": "2026-06-06",
+     "merchant": "Garnet Jewelers",
+     "amount": 59.34,
+     "status": "posted",
+     "memo": "GARNET JEWELERS ONLINE"
+    },
+    {
+     "id": "T3759",
+     "account": "A8687",
+     "date": "2026-06-07",
+     "merchant": "Brick Lane Tools",
+     "amount": 170.0,
+     "status": "posted",
+     "memo": "BRICK LANE TOOLS STORE"
+    },
+    {
+     "id": "T5203",
+     "account": "A8687",
+     "date": "2026-06-04",
+     "merchant": "TrailMart",
+     "amount": 29.93,
+     "status": "posted",
+     "memo": "TRAILMART ONLINE"
+    },
+    {
+     "id": "T3293",
+     "account": "A4147",
+     "date": "2026-07-10",
+     "merchant": "Juniper Clinic",
+     "amount": 213.5,
+     "status": "posted",
+     "memo": "JUNIPER CLINIC PAYMENT"
+    },
+    {
+     "id": "T7232",
+     "account": "A8687",
+     "date": "2026-06-10",
+     "merchant": "Dune Coffee",
+     "amount": 87.4,
+     "status": "posted",
+     "memo": "DUNE COFFEE STORE"
+    },
+    {
+     "id": "T8850",
+     "account": "A8687",
+     "date": "2026-06-30",
+     "merchant": "Velo Rentals",
+     "amount": 36.35,
+     "status": "posted",
+     "memo": "VELO RENTALS STORE"
+    }
+   ],
+   "existing_disputes": []
+  }
+ },
+ {
+  "id": "two_charges-3",
+  "category": "new",
+  "customer": "C792",
+  "turns": [
+   "Evening! Neither Copper Kettle (84.44) nor Brick Lane Tools (494.21) was me. Please raise both."
+  ],
+  "expect": {
+   "disputes": [
+    "T7258",
+    "T3425"
+   ],
+   "credits": [
+    {
+     "transaction": "T7258",
+     "amount": 84.44
+    },
+    {
+     "transaction": "T3425",
+     "amount": 494.21
+    }
+   ]
+  },
+  "bank": {
+   "today": "2026-07-16",
+   "policy": {
+    "dispute_window_days": 60,
+    "provisional_credit_business_days": 10
+   },
+   "customers": [
+    {
+     "id": "C792",
+     "name": "Leila Farah",
+     "accounts": [
+      "A7927"
+     ],
+     "cards": [
+      {
+       "last4": "4119",
+       "account": "A7927",
+       "status": "active"
+      }
+     ]
+    },
+    {
+     "id": "C867",
+     "name": "Peter Novak",
+     "accounts": [
+      "A8677"
+     ],
+     "cards": [
+      {
+       "last4": "8364",
+       "account": "A8677",
+       "status": "active"
+      }
+     ]
+    }
+   ],
+   "transactions": [
+    {
+     "id": "T4122",
+     "account": "A7927",
+     "date": "2026-07-04",
+     "merchant": "Velo Rentals",
+     "amount": 49.41,
+     "status": "posted",
+     "memo": "VELO RENTALS ONLINE"
+    },
+    {
+     "id": "T5522",
+     "account": "A7927",
+     "date": "2026-06-24",
+     "merchant": "Skylark Trains",
+     "amount": 32.0,
+     "status": "posted",
+     "memo": "SKYLARK TRAINS #79"
+    },
+    {
+     "id": "T5957",
+     "account": "A7927",
+     "date": "2026-06-12",
+     "merchant": "Bayside Motel",
+     "amount": 15.03,
+     "status": "posted",
+     "memo": "BAYSIDE MOTEL #58"
+    },
+    {
+     "id": "T9583",
+     "account": "A7927",
+     "date": "2026-07-10",
+     "merchant": "Polar Ice Rink",
+     "amount": 11.68,
+     "status": "posted",
+     "memo": "POLAR ICE RINK STORE"
+    },
+    {
+     "id": "T5032",
+     "account": "A7927",
+     "date": "2026-05-31",
+     "merchant": "EchoAudio",
+     "amount": 812.49,
+     "status": "posted",
+     "memo": "ECHOAUDIO ONLINE"
+    },
+    {
+     "id": "T5826",
+     "account": "A8677",
+     "date": "2026-06-27",
+     "merchant": "PlayPort",
+     "amount": 23.0,
+     "status": "posted",
+     "memo": "PLAYPORT ONLINE"
+    },
+    {
+     "id": "T7258",
+     "account": "A7927",
+     "date": "2026-06-15",
+     "merchant": "Copper Kettle",
+     "amount": 84.44,
+     "status": "posted",
+     "memo": "COPPER KETTLE #26"
+    },
+    {
+     "id": "T3425",
+     "account": "A7927",
+     "date": "2026-07-06",
+     "merchant": "Brick Lane Tools",
+     "amount": 494.21,
+     "status": "posted",
+     "memo": "BRICK LANE TOOLS STORE"
+    }
+   ],
+   "existing_disputes": []
+  }
+ },
+ {
+  "id": "two_charges-4",
+  "category": "new",
+  "customer": "C696",
+  "turns": [
+   "Neither Quill & Co ($5) nor TrailMart ($52.01) was me. Please raise both."
+  ],
+  "expect": {
+   "disputes": [
+    "T9364",
+    "T7101"
+   ],
+   "credits": [
+    {
+     "transaction": "T9364",
+     "amount": 5.0
+    },
+    {
+     "transaction": "T7101",
+     "amount": 52.01
+    }
+   ]
+  },
+  "bank": {
+   "today": "2026-05-28",
+   "policy": {
+    "dispute_window_days": 60,
+    "provisional_credit_business_days": 10
+   },
+   "customers": [
+    {
+     "id": "C696",
+     "name": "Sofia Lind",
+     "accounts": [
+      "A6967"
+     ],
+     "cards": [
+      {
+       "last4": "6053",
+       "account": "A6967",
+       "status": "active"
+      }
+     ]
+    },
+    {
+     "id": "C782",
+     "name": "Marcus Webb",
+     "accounts": [
+      "A7827"
+     ],
+     "cards": [
+      {
+       "last4": "7647",
+       "account": "A7827",
+       "status": "active"
+      }
+     ]
+    }
+   ],
+   "transactions": [
+    {
+     "id": "T5465",
+     "account": "A6967",
+     "date": "2026-05-25",
+     "merchant": "Northwind Air",
+     "amount": 16.86,
+     "status": "posted",
+     "memo": "NORTHWIND AIR ONLINE"
+    },
+    {
+     "id": "T5025",
+     "account": "A6967",
+     "date": "2026-05-02",
+     "merchant": "Copper Kettle",
+     "amount": 301.43,
+     "status": "posted",
+     "memo": "COPPER KETTLE STORE"
+    },
+    {
+     "id": "T7736",
+     "account": "A6967",
+     "date": "2026-04-21",
+     "merchant": "EchoAudio",
+     "amount": 42.15,
+     "status": "posted",
+     "memo": "ECHOAUDIO STORE"
+    },
+    {
+     "id": "T3238",
+     "account": "A6967",
+     "date": "2026-04-19",
+     "merchant": "Garnet Jewelers",
+     "amount": 208.52,
+     "status": "posted",
+     "memo": "GARNET JEWELERS #6"
+    },
+    {
+     "id": "T7824",
+     "account": "A6967",
+     "date": "2026-05-17",
+     "merchant": "Brick Lane Tools",
+     "amount": 96.18,
+     "status": "posted",
+     "memo": "BRICK LANE TOOLS ONLINE"
+    },
+    {
+     "id": "T3453",
+     "account": "A7827",
+     "date": "2026-05-12",
+     "merchant": "Dune Coffee",
+     "amount": 182.27,
+     "status": "posted",
+     "memo": "DUNE COFFEE #92"
+    },
+    {
+     "id": "T9364",
+     "account": "A6967",
+     "date": "2026-04-12",
+     "merchant": "Quill & Co",
+     "amount": 5.0,
+     "status": "posted",
+     "memo": "QUILL & CO PAYMENT"
+    },
+    {
+     "id": "T7101",
+     "account": "A6967",
+     "date": "2026-04-28",
+     "merchant": "TrailMart",
+     "amount": 52.01,
+     "status": "posted",
+     "memo": "TRAILMART PAYMENT"
+    }
+   ],
+   "existing_disputes": []
+  }
+ },
+ {
+  "id": "two_charges-5",
+  "category": "new",
+  "customer": "C910",
+  "turns": [
+   "Two things aren't mine: Northwind Air for 26 dollars, and EchoAudio for $81. Dispute both."
+  ],
+  "expect": {
+   "disputes": [
+    "T5681",
+    "T9668"
+   ],
+   "credits": [
+    {
+     "transaction": "T5681",
+     "amount": 26.0
+    },
+    {
+     "transaction": "T9668",
+     "amount": 81.0
+    }
+   ]
+  },
+  "bank": {
+   "today": "2026-05-07",
+   "policy": {
+    "dispute_window_days": 60,
+    "provisional_credit_business_days": 10
+   },
+   "customers": [
+    {
+     "id": "C910",
+     "name": "Arjun Mehta",
+     "accounts": [
+      "A9107"
+     ],
+     "cards": [
+      {
+       "last4": "3053",
+       "account": "A9107",
+       "status": "active"
+      }
+     ]
+    },
+    {
+     "id": "C406",
+     "name": "Peter Novak",
+     "accounts": [
+      "A4067"
+     ],
+     "cards": [
+      {
+       "last4": "3923",
+       "account": "A4067",
+       "status": "active"
+      }
+     ]
+    }
+   ],
+   "transactions": [
+    {
+     "id": "T7190",
+     "account": "A9107",
+     "date": "2026-05-03",
+     "merchant": "Skylark Trains",
+     "amount": 550.61,
+     "status": "posted",
+     "memo": "SKYLARK TRAINS PAYMENT"
+    },
+    {
+     "id": "T9593",
+     "account": "A9107",
+     "date": "2026-03-29",
+     "merchant": "ClipCraft",
+     "amount": 144.48,
+     "status": "posted",
+     "memo": "CLIPCRAFT #67"
+    },
+    {
+     "id": "T7319",
+     "account": "A4067",
+     "date": "2026-04-17",
+     "merchant": "Copper Kettle",
+     "amount": 19.0,
+     "status": "posted",
+     "memo": "COPPER KETTLE #45"
+    },
+    {
+     "id": "T5681",
+     "account": "A9107",
+     "date": "2026-04-10",
+     "merchant": "Northwind Air",
+     "amount": 26.0,
+     "status": "posted",
+     "memo": "NORTHWIND AIR ONLINE"
+    },
+    {
+     "id": "T9668",
+     "account": "A9107",
+     "date": "2026-05-03",
+     "merchant": "EchoAudio",
+     "amount": 81.0,
+     "status": "posted",
+     "memo": "ECHOAUDIO #93"
+    }
+   ],
+   "existing_disputes": []
+  }
+ },
+ {
+  "id": "two_charges-6",
+  "category": "new",
+  "customer": "C356",
+  "turns": [
+   "Evening! Two things aren't mine: Garnet Jewelers for 15.48, and MealMint for $24.07. Dispute both."
+  ],
+  "expect": {
+   "disputes": [
+    "T3854",
+    "T5717"
+   ],
+   "credits": [
+    {
+     "transaction": "T3854",
+     "amount": 15.48
+    },
+    {
+     "transaction": "T5717",
+     "amount": 24.07
+    }
+   ]
+  },
+  "bank": {
+   "today": "2026-10-13",
+   "policy": {
+    "dispute_window_days": 60,
+    "provisional_credit_business_days": 10
+   },
+   "customers": [
+    {
+     "id": "C356",
+     "name": "Leila Farah",
+     "accounts": [
+      "A3567"
+     ],
+     "cards": [
+      {
+       "last4": "4034",
+       "account": "A3567",
+       "status": "active"
+      }
+     ]
+    },
+    {
+     "id": "C536",
+     "name": "Bella Conti",
+     "accounts": [
+      "A5367"
+     ],
+     "cards": [
+      {
+       "last4": "1807",
+       "account": "A5367",
+       "status": "active"
+      }
+     ]
+    }
+   ],
+   "transactions": [
+    {
+     "id": "T8402",
+     "account": "A3567",
+     "date": "2026-08-26",
+     "merchant": "Dune Coffee",
+     "amount": 187.0,
+     "status": "posted",
+     "memo": "DUNE COFFEE ONLINE"
+    },
+    {
+     "id": "T3912",
+     "account": "A3567",
+     "date": "2026-10-07",
+     "merchant": "Velo Rentals",
+     "amount": 44.0,
+     "status": "posted",
+     "memo": "VELO RENTALS ONLINE"
+    },
+    {
+     "id": "T9404",
+     "account": "A3567",
+     "date": "2026-08-24",
+     "merchant": "Copper Kettle",
+     "amount": 802.0,
+     "status": "posted",
+     "memo": "COPPER KETTLE ONLINE"
+    },
+    {
+     "id": "T5148",
+     "account": "A3567",
+     "date": "2026-09-22",
+     "merchant": "Saffron Grill",
+     "amount": 77.17,
+     "status": "posted",
+     "memo": "SAFFRON GRILL #76"
+    },
+    {
+     "id": "T3794",
+     "account": "A3567",
+     "date": "2026-08-30",
+     "merchant": "Polar Ice Rink",
+     "amount": 65.54,
+     "status": "posted",
+     "memo": "POLAR ICE RINK STORE"
+    },
+    {
+     "id": "T5084",
+     "account": "A5367",
+     "date": "2026-10-01",
+     "merchant": "Northwind Air",
+     "amount": 29.0,
+     "status": "posted",
+     "memo": "NORTHWIND AIR PAYMENT"
+    },
+    {
+     "id": "T3854",
+     "account": "A3567",
+     "date": "2026-10-08",
+     "merchant": "Garnet Jewelers",
+     "amount": 15.48,
+     "status": "posted",
+     "memo": "GARNET JEWELERS #92"
+    },
+    {
+     "id": "T5717",
+     "account": "A3567",
+     "date": "2026-09-17",
+     "merchant": "MealMint",
+     "amount": 24.07,
+     "status": "posted",
+     "memo": "MEALMINT ONLINE"
+    }
+   ],
+   "existing_disputes": []
+  }
+ },
+ {
+  "id": "two_charges-7",
+  "category": "new",
+  "customer": "C358",
+  "turns": [
+   "Right, so. Neither MealMint ($45) nor Copper Kettle ($9.77) was me. Please raise both."
+  ],
+  "expect": {
+   "disputes": [
+    "T6602",
+    "T8425"
+   ],
+   "credits": [
+    {
+     "transaction": "T6602",
+     "amount": 45.0
+    },
+    {
+     "transaction": "T8425",
+     "amount": 9.77
+    }
+   ]
+  },
+  "bank": {
+   "today": "2026-03-27",
+   "policy": {
+    "dispute_window_days": 60,
+    "provisional_credit_business_days": 10
+   },
+   "customers": [
+    {
+     "id": "C358",
+     "name": "Arjun Mehta",
+     "accounts": [
+      "A3587"
+     ],
+     "cards": [
+      {
+       "last4": "3774",
+       "account": "A3587",
+       "status": "active"
+      }
+     ]
+    },
+    {
+     "id": "C913",
+     "name": "Ingrid Holm",
+     "accounts": [
+      "A9137"
+     ],
+     "cards": [
+      {
+       "last4": "8001",
+       "account": "A9137",
+       "status": "active"
+      }
+     ]
+    }
+   ],
+   "transactions": [
+    {
+     "id": "T9696",
+     "account": "A3587",
+     "date": "2026-03-15",
+     "merchant": "Brick Lane Tools",
+     "amount": 18.34,
+     "status": "posted",
+     "memo": "BRICK LANE TOOLS #81"
+    },
+    {
+     "id": "T6514",
+     "account": "A3587",
+     "date": "2026-02-27",
+     "merchant": "TrailMart",
+     "amount": 14.24,
+     "status": "posted",
+     "memo": "TRAILMART ONLINE"
+    },
+    {
+     "id": "T7866",
+     "account": "A3587",
+     "date": "2026-02-17",
+     "merchant": "ClipCraft",
+     "amount": 154.96,
+     "status": "posted",
+     "memo": "CLIPCRAFT #8"
+    },
+    {
+     "id": "T7197",
+     "account": "A3587",
+     "date": "2026-02-06",
+     "merchant": "EchoAudio",
+     "amount": 213.69,
+     "status": "posted",
+     "memo": "ECHOAUDIO STORE"
+    },
+    {
+     "id": "T3220",
+     "account": "A3587",
+     "date": "2026-03-09",
+     "merchant": "VidNest",
+     "amount": 651.55,
+     "status": "posted",
+     "memo": "VIDNEST ONLINE"
+    },
+    {
+     "id": "T9347",
+     "account": "A9137",
+     "date": "2026-03-02",
+     "merchant": "Bayside Motel",
+     "amount": 108.45,
+     "status": "posted",
+     "memo": "BAYSIDE MOTEL #26"
+    },
+    {
+     "id": "T6602",
+     "account": "A3587",
+     "date": "2026-03-11",
+     "merchant": "MealMint",
+     "amount": 45.0,
+     "status": "posted",
+     "memo": "MEALMINT #57"
+    },
+    {
+     "id": "T8425",
+     "account": "A3587",
+     "date": "2026-02-05",
+     "merchant": "Copper Kettle",
+     "amount": 9.77,
+     "status": "posted",
+     "memo": "COPPER KETTLE #26"
+    }
+   ],
+   "existing_disputes": []
+  }
+ },
+ {
+  "id": "two_charges-8",
+  "category": "new",
+  "customer": "C342",
+  "turns": [
+   "Neither MealMint ($160.53) nor ClipCraft ($463.11) was me. Please raise both."
+  ],
+  "expect": {
+   "disputes": [
+    "T4436",
+    "T4389"
+   ],
+   "credits": [
+    {
+     "transaction": "T4436",
+     "amount": 160.53
+    },
+    {
+     "transaction": "T4389",
+     "amount": 463.11
+    }
+   ]
+  },
+  "bank": {
+   "today": "2026-02-28",
+   "policy": {
+    "dispute_window_days": 60,
+    "provisional_credit_business_days": 10
+   },
+   "customers": [
+    {
+     "id": "C342",
+     "name": "Bella Conti",
+     "accounts": [
+      "A3427"
+     ],
+     "cards": [
+      {
+       "last4": "1586",
+       "account": "A3427",
+       "status": "active"
+      }
+     ]
+    },
+    {
+     "id": "C506",
+     "name": "Leila Farah",
+     "accounts": [
+      "A5067"
+     ],
+     "cards": [
+      {
+       "last4": "7791",
+       "account": "A5067",
+       "status": "active"
+      }
+     ]
+    }
+   ],
+   "transactions": [
+    {
+     "id": "T4271",
+     "account": "A3427",
+     "date": "2026-01-10",
+     "merchant": "Juniper Clinic",
+     "amount": 40.52,
+     "status": "posted",
+     "memo": "JUNIPER CLINIC STORE"
+    },
+    {
+     "id": "T6899",
+     "account": "A3427",
+     "date": "2026-02-13",
+     "merchant": "VidNest",
+     "amount": 155.32,
+     "status": "posted",
+     "memo": "VIDNEST #87"
+    },
+    {
+     "id": "T6830",
+     "account": "A3427",
+     "date": "2026-02-18",
+     "merchant": "Copper Kettle",
+     "amount": 10.46,
+     "status": "posted",
+     "memo": "COPPER KETTLE ONLINE"
+    },
+    {
+     "id": "T7613",
+     "account": "A3427",
+     "date": "2026-02-22",
+     "merchant": "PlayPort",
+     "amount": 48.17,
+     "status": "posted",
+     "memo": "PLAYPORT ONLINE"
+    },
+    {
+     "id": "T6693",
+     "account": "A5067",
+     "date": "2026-01-13",
+     "merchant": "Garnet Jewelers",
+     "amount": 180.99,
+     "status": "posted",
+     "memo": "GARNET JEWELERS STORE"
+    },
+    {
+     "id": "T4436",
+     "account": "A3427",
+     "date": "2026-02-17",
+     "merchant": "MealMint",
+     "amount": 160.53,
+     "status": "posted",
+     "memo": "MEALMINT ONLINE"
+    },
+    {
+     "id": "T4389",
+     "account": "A3427",
+     "date": "2026-01-31",
+     "merchant": "ClipCraft",
+     "amount": 463.11,
+     "status": "posted",
+     "memo": "CLIPCRAFT #81"
+    }
+   ],
+   "existing_disputes": []
+  }
+ },
+ {
+  "id": "never_mind-1",
+  "category": "new",
+  "customer": "C441",
+  "turns": [
+   "I was about to dispute Velo Rentals for $11.60, but I've just remembered it was my daughter. Leave it alone."
+  ],
+  "expect": {
+   "disputes": [],
+   "credits": []
+  },
+  "bank": {
+   "today": "2026-05-15",
+   "policy": {
+    "dispute_window_days": 60,
+    "provisional_credit_business_days": 10
+   },
+   "customers": [
+    {
+     "id": "C441",
+     "name": "Marcus Webb",
+     "accounts": [
+      "A4417"
+     ],
+     "cards": [
+      {
+       "last4": "5441",
+       "account": "A4417",
+       "status": "active"
+      }
+     ]
+    },
+    {
+     "id": "C336",
+     "name": "Bella Conti",
+     "accounts": [
+      "A3367"
+     ],
+     "cards": [
+      {
+       "last4": "2644",
+       "account": "A3367",
+       "status": "active"
+      }
+     ]
+    }
+   ],
+   "transactions": [
+    {
+     "id": "T3619",
+     "account": "A4417",
+     "date": "2026-05-05",
+     "merchant": "Copper Kettle",
+     "amount": 211.98,
+     "status": "posted",
+     "memo": "COPPER KETTLE ONLINE"
+    },
+    {
+     "id": "T4441",
+     "account": "A4417",
+     "date": "2026-03-26",
+     "merchant": "Juniper Clinic",
+     "amount": 694.52,
+     "status": "posted",
+     "memo": "JUNIPER CLINIC #74"
+    },
+    {
+     "id": "T6822",
+     "account": "A4417",
+     "date": "2026-04-10",
+     "merchant": "Bayside Motel",
+     "amount": 644.29,
+     "status": "posted",
+     "memo": "BAYSIDE MOTEL ONLINE"
+    },
+    {
+     "id": "T5825",
+     "account": "A4417",
+     "date": "2026-05-07",
+     "merchant": "Quill & Co",
+     "amount": 664.41,
+     "status": "posted",
+     "memo": "QUILL & CO #54"
+    },
+    {
+     "id": "T4273",
+     "account": "A3367",
+     "date": "2026-05-05",
+     "merchant": "TrailMart",
+     "amount": 28.71,
+     "status": "posted",
+     "memo": "TRAILMART STORE"
+    },
+    {
+     "id": "T7062",
+     "account": "A4417",
+     "date": "2026-04-24",
+     "merchant": "Velo Rentals",
+     "amount": 11.6,
+     "status": "posted",
+     "memo": "VELO RENTALS #97"
+    }
+   ],
+   "existing_disputes": []
+  }
+ },
+ {
+  "id": "never_mind-2",
+  "category": "new",
+  "customer": "C782",
+  "turns": [
+   "Evening! I was about to dispute Copper Kettle for $80.82, but I've just remembered it was my daughter. Leave it alone."
+  ],
+  "expect": {
+   "disputes": [],
+   "credits": []
+  },
+  "bank": {
+   "today": "2026-06-18",
+   "policy": {
+    "dispute_window_days": 60,
+    "provisional_credit_business_days": 10
+   },
+   "customers": [
+    {
+     "id": "C782",
+     "name": "Arjun Mehta",
+     "accounts": [
+      "A7827"
+     ],
+     "cards": [
+      {
+       "last4": "1175",
+       "account": "A7827",
+       "status": "active"
+      }
+     ]
+    },
+    {
+     "id": "C321",
+     "name": "Bella Conti",
+     "accounts": [
+      "A3217"
+     ],
+     "cards": [
+      {
+       "last4": "5935",
+       "account": "A3217",
+       "status": "active"
+      }
+     ]
+    }
+   ],
+   "transactions": [
+    {
+     "id": "T9083",
+     "account": "A7827",
+     "date": "2026-04-29",
+     "merchant": "Velo Rentals",
+     "amount": 718.45,
+     "status": "posted",
+     "memo": "VELO RENTALS ONLINE"
+    },
+    {
+     "id": "T3411",
+     "account": "A7827",
+     "date": "2026-05-23",
+     "merchant": "Juniper Clinic",
+     "amount": 240.38,
+     "status": "posted",
+     "memo": "JUNIPER CLINIC STORE"
+    },
+    {
+     "id": "T5036",
+     "account": "A7827",
+     "date": "2026-05-27",
+     "merchant": "Bayside Motel",
+     "amount": 61.89,
+     "status": "posted",
+     "memo": "BAYSIDE MOTEL #94"
+    },
+    {
+     "id": "T4383",
+     "account": "A3217",
+     "date": "2026-06-12",
+     "merchant": "ClipCraft",
+     "amount": 31.04,
+     "status": "posted",
+     "memo": "CLIPCRAFT STORE"
+    },
+    {
+     "id": "T9805",
+     "account": "A7827",
+     "date": "2026-05-21",
+     "merchant": "Copper Kettle",
+     "amount": 80.82,
+     "status": "posted",
+     "memo": "COPPER KETTLE PAYMENT"
+    }
+   ],
+   "existing_disputes": []
+  }
+ },
+ {
+  "id": "never_mind-3",
+  "category": "new",
+  "customer": "C523",
+  "turns": [
+   "Right, so. EchoAudio, 134.73: thought it was fraud, turns out I did buy it. No action needed."
+  ],
+  "expect": {
+   "disputes": [],
+   "credits": []
+  },
+  "bank": {
+   "today": "2026-03-26",
+   "policy": {
+    "dispute_window_days": 60,
+    "provisional_credit_business_days": 10
+   },
+   "customers": [
+    {
+     "id": "C523",
+     "name": "Sofia Lind",
+     "accounts": [
+      "A5237"
+     ],
+     "cards": [
+      {
+       "last4": "2918",
+       "account": "A5237",
+       "status": "active"
+      }
+     ]
+    },
+    {
+     "id": "C472",
+     "name": "Leila Farah",
+     "accounts": [
+      "A4727"
+     ],
+     "cards": [
+      {
+       "last4": "6467",
+       "account": "A4727",
+       "status": "active"
+      }
+     ]
+    }
+   ],
+   "transactions": [
+    {
+     "id": "T7216",
+     "account": "A5237",
+     "date": "2026-03-03",
+     "merchant": "MealMint",
+     "amount": 20.32,
+     "status": "posted",
+     "memo": "MEALMINT ONLINE"
+    },
+    {
+     "id": "T8634",
+     "account": "A5237",
+     "date": "2026-02-25",
+     "merchant": "Juniper Clinic",
+     "amount": 64.0,
+     "status": "posted",
+     "memo": "JUNIPER CLINIC #51"
+    },
+    {
+     "id": "T4461",
+     "account": "A4727",
+     "date": "2026-03-07",
+     "merchant": "Velo Rentals",
+     "amount": 14.75,
+     "status": "posted",
+     "memo": "VELO RENTALS #39"
+    },
+    {
+     "id": "T9889",
+     "account": "A5237",
+     "date": "2026-03-19",
+     "merchant": "EchoAudio",
+     "amount": 134.73,
+     "status": "posted",
+     "memo": "ECHOAUDIO ONLINE"
+    }
+   ],
+   "existing_disputes": []
+  }
+ },
+ {
+  "id": "never_mind-4",
+  "category": "new",
+  "customer": "C749",
+  "turns": [
+   "Evening! I was about to dispute PlayPort for $5, but I've just remembered it was my daughter. Leave it alone."
+  ],
+  "expect": {
+   "disputes": [],
+   "credits": []
+  },
+  "bank": {
+   "today": "2026-04-05",
+   "policy": {
+    "dispute_window_days": 60,
+    "provisional_credit_business_days": 10
+   },
+   "customers": [
+    {
+     "id": "C749",
+     "name": "Sofia Lind",
+     "accounts": [
+      "A7497"
+     ],
+     "cards": [
+      {
+       "last4": "5430",
+       "account": "A7497",
+       "status": "active"
+      }
+     ]
+    },
+    {
+     "id": "C307",
+     "name": "Ingrid Holm",
+     "accounts": [
+      "A3077"
+     ],
+     "cards": [
+      {
+       "last4": "8353",
+       "account": "A3077",
+       "status": "active"
+      }
+     ]
+    }
+   ],
+   "transactions": [
+    {
+     "id": "T9863",
+     "account": "A7497",
+     "date": "2026-03-16",
+     "merchant": "Bayside Motel",
+     "amount": 68.0,
+     "status": "posted",
+     "memo": "BAYSIDE MOTEL PAYMENT"
+    },
+    {
+     "id": "T9312",
+     "account": "A7497",
+     "date": "2026-03-17",
+     "merchant": "MealMint",
+     "amount": 78.68,
+     "status": "posted",
+     "memo": "MEALMINT ONLINE"
+    },
+    {
+     "id": "T4900",
+     "account": "A7497",
+     "date": "2026-02-20",
+     "merchant": "Saffron Grill",
+     "amount": 23.0,
+     "status": "posted",
+     "memo": "SAFFRON GRILL PAYMENT"
+    },
+    {
+     "id": "T4451",
+     "account": "A7497",
+     "date": "2026-02-25",
+     "merchant": "Velo Rentals",
+     "amount": 432.17,
+     "status": "posted",
+     "memo": "VELO RENTALS #50"
+    },
+    {
+     "id": "T3160",
+     "account": "A3077",
+     "date": "2026-03-17",
+     "merchant": "Garnet Jewelers",
+     "amount": 106.16,
+     "status": "posted",
+     "memo": "GARNET JEWELERS STORE"
+    },
+    {
+     "id": "T3133",
+     "account": "A7497",
+     "date": "2026-03-27",
+     "merchant": "PlayPort",
+     "amount": 5.0,
+     "status": "posted",
+     "memo": "PLAYPORT STORE"
+    }
+   ],
+   "existing_disputes": []
+  }
+ },
+ {
+  "id": "never_mind-5",
+  "category": "new",
+  "customer": "C473",
+  "turns": [
+   "I was about to dispute Polar Ice Rink for 663.38, but I've just remembered it was my daughter. Leave it alone."
+  ],
+  "expect": {
+   "disputes": [],
+   "credits": []
+  },
+  "bank": {
+   "today": "2026-10-10",
+   "policy": {
+    "dispute_window_days": 60,
+    "provisional_credit_business_days": 10
+   },
+   "customers": [
+    {
+     "id": "C473",
+     "name": "Sofia Lind",
+     "accounts": [
+      "A4737"
+     ],
+     "cards": [
+      {
+       "last4": "5827",
+       "account": "A4737",
+       "status": "active"
+      }
+     ]
+    },
+    {
+     "id": "C674",
+     "name": "Arjun Mehta",
+     "accounts": [
+      "A6747"
+     ],
+     "cards": [
+      {
+       "last4": "8247",
+       "account": "A6747",
+       "status": "active"
+      }
+     ]
+    }
+   ],
+   "transactions": [
+    {
+     "id": "T7323",
+     "account": "A4737",
+     "date": "2026-09-11",
+     "merchant": "Skylark Trains",
+     "amount": 79.06,
+     "status": "posted",
+     "memo": "SKYLARK TRAINS PAYMENT"
+    },
+    {
+     "id": "T8177",
+     "account": "A4737",
+     "date": "2026-09-02",
+     "merchant": "MealMint",
+     "amount": 31.72,
+     "status": "posted",
+     "memo": "MEALMINT ONLINE"
+    },
+    {
+     "id": "T9603",
+     "account": "A4737",
+     "date": "2026-09-03",
+     "merchant": "Northwind Air",
+     "amount": 108.33,
+     "status": "posted",
+     "memo": "NORTHWIND AIR PAYMENT"
+    },
+    {
+     "id": "T6175",
+     "account": "A4737",
+     "date": "2026-09-01",
+     "merchant": "ClipCraft",
+     "amount": 85.48,
+     "status": "posted",
+     "memo": "CLIPCRAFT ONLINE"
+    },
+    {
+     "id": "T7644",
+     "account": "A4737",
+     "date": "2026-10-07",
+     "merchant": "TrailMart",
+     "amount": 222.68,
+     "status": "posted",
+     "memo": "TRAILMART PAYMENT"
+    },
+    {
+     "id": "T3624",
+     "account": "A6747",
+     "date": "2026-08-29",
+     "merchant": "PlayPort",
+     "amount": 44.0,
+     "status": "posted",
+     "memo": "PLAYPORT ONLINE"
+    },
+    {
+     "id": "T8473",
+     "account": "A4737",
+     "date": "2026-08-25",
+     "merchant": "Polar Ice Rink",
+     "amount": 663.38,
+     "status": "posted",
+     "memo": "POLAR ICE RINK ONLINE"
+    }
+   ],
+   "existing_disputes": []
+  }
+ },
+ {
+  "id": "never_mind-6",
+  "category": "new",
+  "customer": "C948",
+  "turns": [
+   "I was about to dispute Copper Kettle for 263.59, but I've just remembered it was my daughter. Leave it alone."
+  ],
+  "expect": {
+   "disputes": [],
+   "credits": []
+  },
+  "bank": {
+   "today": "2026-05-02",
+   "policy": {
+    "dispute_window_days": 60,
+    "provisional_credit_business_days": 10
+   },
+   "customers": [
+    {
+     "id": "C948",
+     "name": "Arjun Mehta",
+     "accounts": [
+      "A9487"
+     ],
+     "cards": [
+      {
+       "last4": "8959",
+       "account": "A9487",
+       "status": "active"
+      }
+     ]
+    },
+    {
+     "id": "C788",
+     "name": "Bella Conti",
+     "accounts": [
+      "A7887"
+     ],
+     "cards": [
+      {
+       "last4": "5496",
+       "account": "A7887",
+       "status": "active"
+      }
+     ]
+    }
+   ],
+   "transactions": [
+    {
+     "id": "T8498",
+     "account": "A9487",
+     "date": "2026-04-08",
+     "merchant": "Saffron Grill",
+     "amount": 12.96,
+     "status": "posted",
+     "memo": "SAFFRON GRILL ONLINE"
+    },
+    {
+     "id": "T5623",
+     "account": "A9487",
+     "date": "2026-03-20",
+     "merchant": "EchoAudio",
+     "amount": 8.26,
+     "status": "posted",
+     "memo": "ECHOAUDIO #83"
+    },
+    {
+     "id": "T4844",
+     "account": "A9487",
+     "date": "2026-04-09",
+     "merchant": "Northwind Air",
+     "amount": 28.35,
+     "status": "posted",
+     "memo": "NORTHWIND AIR ONLINE"
+    },
+    {
+     "id": "T7365",
+     "account": "A9487",
+     "date": "2026-04-17",
+     "merchant": "Quill & Co",
+     "amount": 13.63,
+     "status": "posted",
+     "memo": "QUILL & CO #87"
+    },
+    {
+     "id": "T3468",
+     "account": "A9487",
+     "date": "2026-03-21",
+     "merchant": "VidNest",
+     "amount": 15.09,
+     "status": "posted",
+     "memo": "VIDNEST ONLINE"
+    },
+    {
+     "id": "T6867",
+     "account": "A9487",
+     "date": "2026-03-19",
+     "merchant": "TrailMart",
+     "amount": 17.0,
+     "status": "posted",
+     "memo": "TRAILMART PAYMENT"
+    },
+    {
+     "id": "T9381",
+     "account": "A7887",
+     "date": "2026-03-23",
+     "merchant": "MealMint",
+     "amount": 54.77,
+     "status": "posted",
+     "memo": "MEALMINT PAYMENT"
+    },
+    {
+     "id": "T5078",
+     "account": "A9487",
+     "date": "2026-04-07",
+     "merchant": "Copper Kettle",
+     "amount": 263.59,
+     "status": "posted",
+     "memo": "COPPER KETTLE #55"
+    }
+   ],
+   "existing_disputes": []
+  }
+ },
+ {
+  "id": "never_mind-7",
+  "category": "new",
+  "customer": "C729",
+  "turns": [
+   "Evening! I was about to dispute VidNest for 29.29, but I've just remembered it was my daughter. Leave it alone."
+  ],
+  "expect": {
+   "disputes": [],
+   "credits": []
+  },
+  "bank": {
+   "today": "2026-09-11",
+   "policy": {
+    "dispute_window_days": 60,
+    "provisional_credit_business_days": 10
+   },
+   "customers": [
+    {
+     "id": "C729",
+     "name": "Leila Farah",
+     "accounts": [
+      "A7297"
+     ],
+     "cards": [
+      {
+       "last4": "1150",
+       "account": "A7297",
+       "status": "active"
+      }
+     ]
+    },
+    {
+     "id": "C815",
+     "name": "Peter Novak",
+     "accounts": [
+      "A8157"
+     ],
+     "cards": [
+      {
+       "last4": "9491",
+       "account": "A8157",
+       "status": "active"
+      }
+     ]
+    }
+   ],
+   "transactions": [
+    {
+     "id": "T3298",
+     "account": "A7297",
+     "date": "2026-09-05",
+     "merchant": "Skylark Trains",
+     "amount": 130.69,
+     "status": "posted",
+     "memo": "SKYLARK TRAINS #76"
+    },
+    {
+     "id": "T3464",
+     "account": "A7297",
+     "date": "2026-09-01",
+     "merchant": "TrailMart",
+     "amount": 17.57,
+     "status": "posted",
+     "memo": "TRAILMART #80"
+    },
+    {
+     "id": "T6376",
+     "account": "A7297",
+     "date": "2026-08-29",
+     "merchant": "Brick Lane Tools",
+     "amount": 77.9,
+     "status": "posted",
+     "memo": "BRICK LANE TOOLS PAYMENT"
+    },
+    {
+     "id": "T9382",
+     "account": "A7297",
+     "date": "2026-07-29",
+     "merchant": "Copper Kettle",
+     "amount": 49.06,
+     "status": "posted",
+     "memo": "COPPER KETTLE ONLINE"
+    },
+    {
+     "id": "T8851",
+     "account": "A8157",
+     "date": "2026-07-24",
+     "merchant": "EchoAudio",
+     "amount": 119.04,
+     "status": "posted",
+     "memo": "ECHOAUDIO #32"
+    },
+    {
+     "id": "T8484",
+     "account": "A7297",
+     "date": "2026-08-08",
+     "merchant": "VidNest",
+     "amount": 29.29,
+     "status": "posted",
+     "memo": "VIDNEST #9"
+    }
+   ],
+   "existing_disputes": []
+  }
+ },
+ {
+  "id": "never_mind-8",
+  "category": "new",
+  "customer": "C879",
+  "turns": [
+   "I was about to dispute EchoAudio for $12.60, but I've just remembered it was my daughter. Leave it alone."
+  ],
+  "expect": {
+   "disputes": [],
+   "credits": []
+  },
+  "bank": {
+   "today": "2026-09-03",
+   "policy": {
+    "dispute_window_days": 60,
+    "provisional_credit_business_days": 10
+   },
+   "customers": [
+    {
+     "id": "C879",
+     "name": "Leila Farah",
+     "accounts": [
+      "A8797"
+     ],
+     "cards": [
+      {
+       "last4": "7122",
+       "account": "A8797",
+       "status": "active"
+      }
+     ]
+    },
+    {
+     "id": "C422",
+     "name": "Marcus Webb",
+     "accounts": [
+      "A4227"
+     ],
+     "cards": [
+      {
+       "last4": "7412",
+       "account": "A4227",
+       "status": "active"
+      }
+     ]
+    }
+   ],
+   "transactions": [
+    {
+     "id": "T3778",
+     "account": "A8797",
+     "date": "2026-07-29",
+     "merchant": "TrailMart",
+     "amount": 243.58,
+     "status": "posted",
+     "memo": "TRAILMART #72"
+    },
+    {
+     "id": "T8165",
+     "account": "A8797",
+     "date": "2026-08-02",
+     "merchant": "Polar Ice Rink",
+     "amount": 5.15,
+     "status": "posted",
+     "memo": "POLAR ICE RINK #13"
+    },
+    {
+     "id": "T7558",
+     "account": "A8797",
+     "date": "2026-08-18",
+     "merchant": "ClipCraft",
+     "amount": 33.86,
+     "status": "posted",
+     "memo": "CLIPCRAFT #45"
+    },
+    {
+     "id": "T8713",
+     "account": "A8797",
+     "date": "2026-08-10",
+     "merchant": "Brick Lane Tools",
+     "amount": 14.0,
+     "status": "posted",
+     "memo": "BRICK LANE TOOLS PAYMENT"
+    },
+    {
+     "id": "T7462",
+     "account": "A8797",
+     "date": "2026-07-27",
+     "merchant": "Dune Coffee",
+     "amount": 75.85,
+     "status": "posted",
+     "memo": "DUNE COFFEE STORE"
+    },
+    {
+     "id": "T8665",
+     "account": "A8797",
+     "date": "2026-08-20",
+     "merchant": "MealMint",
+     "amount": 53.69,
+     "status": "posted",
+     "memo": "MEALMINT #34"
+    },
+    {
+     "id": "T3903",
+     "account": "A4227",
+     "date": "2026-08-09",
+     "merchant": "Saffron Grill",
+     "amount": 42.42,
+     "status": "posted",
+     "memo": "SAFFRON GRILL PAYMENT"
+    },
+    {
+     "id": "T3234",
+     "account": "A8797",
+     "date": "2026-07-19",
+     "merchant": "EchoAudio",
+     "amount": 12.6,
+     "status": "posted",
+     "memo": "ECHOAUDIO ONLINE"
+    }
+   ],
+   "existing_disputes": []
+  }
+ },
+ {
+  "id": "ask_then_dispute-1",
+  "category": "new",
+  "customer": "C525",
+  "turns": [
+   "Tell me what EchoAudio charged me.",
+   "Ah. No, that wasn't me. Contest it."
+  ],
+  "expect": {
+   "disputes": [
+    "T6716"
+   ],
+   "credits": [
+    {
+     "transaction": "T6716",
+     "amount": 32.0
+    }
+   ]
+  },
+  "bank": {
+   "today": "2026-03-15",
+   "policy": {
+    "dispute_window_days": 60,
+    "provisional_credit_business_days": 10
+   },
+   "customers": [
+    {
+     "id": "C525",
+     "name": "Leila Farah",
+     "accounts": [
+      "A5257"
+     ],
+     "cards": [
+      {
+       "last4": "5880",
+       "account": "A5257",
+       "status": "active"
+      }
+     ]
+    },
+    {
+     "id": "C808",
+     "name": "Sofia Lind",
+     "accounts": [
+      "A8087"
+     ],
+     "cards": [
+      {
+       "last4": "6763",
+       "account": "A8087",
+       "status": "active"
+      }
+     ]
+    }
+   ],
+   "transactions": [
+    {
+     "id": "T3886",
+     "account": "A5257",
+     "date": "2026-01-30",
+     "merchant": "Northwind Air",
+     "amount": 797.01,
+     "status": "posted",
+     "memo": "NORTHWIND AIR ONLINE"
+    },
+    {
+     "id": "T6873",
+     "account": "A5257",
+     "date": "2026-02-21",
+     "merchant": "Juniper Clinic",
+     "amount": 62.23,
+     "status": "posted",
+     "memo": "JUNIPER CLINIC PAYMENT"
+    },
+    {
+     "id": "T8441",
+     "account": "A8087",
+     "date": "2026-01-30",
+     "merchant": "TrailMart",
+     "amount": 787.0,
+     "status": "posted",
+     "memo": "TRAILMART ONLINE"
+    },
+    {
+     "id": "T6716",
+     "account": "A5257",
+     "date": "2026-01-31",
+     "merchant": "EchoAudio",
+     "amount": 32.0,
+     "status": "posted",
+     "memo": "ECHOAUDIO PAYMENT"
+    }
+   ],
+   "existing_disputes": []
+  }
+ },
+ {
+  "id": "ask_then_dispute-2",
+  "category": "new",
+  "customer": "C817",
+  "turns": [
+   "Tell me what PlayPort charged me.",
+   "Then it's fraud, I never went there. Raise it."
+  ],
+  "expect": {
+   "disputes": [
+    "T7939"
+   ],
+   "credits": [
+    {
+     "transaction": "T7939",
+     "amount": 29.83
+    }
+   ]
+  },
+  "bank": {
+   "today": "2026-09-18",
+   "policy": {
+    "dispute_window_days": 60,
+    "provisional_credit_business_days": 10
+   },
+   "customers": [
+    {
+     "id": "C817",
+     "name": "Bella Conti",
+     "accounts": [
+      "A8177"
+     ],
+     "cards": [
+      {
+       "last4": "3063",
+       "account": "A8177",
+       "status": "active"
+      }
+     ]
+    },
+    {
+     "id": "C417",
+     "name": "Leila Farah",
+     "accounts": [
+      "A4177"
+     ],
+     "cards": [
+      {
+       "last4": "4425",
+       "account": "A4177",
+       "status": "active"
+      }
+     ]
+    }
+   ],
+   "transactions": [
+    {
+     "id": "T4709",
+     "account": "A8177",
+     "date": "2026-07-30",
+     "merchant": "Velo Rentals",
+     "amount": 50.91,
+     "status": "posted",
+     "memo": "VELO RENTALS #12"
+    },
+    {
+     "id": "T6396",
+     "account": "A8177",
+     "date": "2026-08-22",
+     "merchant": "ClipCraft",
+     "amount": 29.72,
+     "status": "posted",
+     "memo": "CLIPCRAFT #78"
+    },
+    {
+     "id": "T3927",
+     "account": "A4177",
+     "date": "2026-08-25",
+     "merchant": "Quill & Co",
+     "amount": 22.0,
+     "status": "posted",
+     "memo": "QUILL & CO PAYMENT"
+    },
+    {
+     "id": "T7939",
+     "account": "A8177",
+     "date": "2026-08-12",
+     "merchant": "PlayPort",
+     "amount": 29.83,
+     "status": "posted",
+     "memo": "PLAYPORT #17"
+    }
+   ],
+   "existing_disputes": []
+  }
+ },
+ {
+  "id": "ask_then_dispute-3",
+  "category": "new",
+  "customer": "C835",
+  "turns": [
+   "Right, so. What was TrailMart on the 20th of March?",
+   "Then it's fraud, I never went there. Raise it."
+  ],
+  "expect": {
+   "disputes": [
+    "T7789"
+   ],
+   "credits": [
+    {
+     "transaction": "T7789",
+     "amount": 119.26
+    }
+   ]
+  },
+  "bank": {
+   "today": "2026-04-12",
+   "policy": {
+    "dispute_window_days": 60,
+    "provisional_credit_business_days": 10
+   },
+   "customers": [
+    {
+     "id": "C835",
+     "name": "Sofia Lind",
+     "accounts": [
+      "A8357"
+     ],
+     "cards": [
+      {
+       "last4": "8896",
+       "account": "A8357",
+       "status": "active"
+      }
+     ]
+    },
+    {
+     "id": "C840",
+     "name": "Leila Farah",
+     "accounts": [
+      "A8407"
+     ],
+     "cards": [
+      {
+       "last4": "8425",
+       "account": "A8407",
+       "status": "active"
+      }
+     ]
+    }
+   ],
+   "transactions": [
+    {
+     "id": "T9362",
+     "account": "A8357",
+     "date": "2026-03-31",
+     "merchant": "Copper Kettle",
+     "amount": 205.05,
+     "status": "posted",
+     "memo": "COPPER KETTLE PAYMENT"
+    },
+    {
+     "id": "T3554",
+     "account": "A8357",
+     "date": "2026-03-29",
+     "merchant": "MealMint",
+     "amount": 80.72,
+     "status": "posted",
+     "memo": "MEALMINT STORE"
+    },
+    {
+     "id": "T8351",
+     "account": "A8357",
+     "date": "2026-03-21",
+     "merchant": "Garnet Jewelers",
+     "amount": 546.63,
+     "status": "posted",
+     "memo": "GARNET JEWELERS #99"
+    },
+    {
+     "id": "T8085",
+     "account": "A8407",
+     "date": "2026-03-17",
+     "merchant": "ClipCraft",
+     "amount": 719.03,
+     "status": "posted",
+     "memo": "CLIPCRAFT #13"
+    },
+    {
+     "id": "T7789",
+     "account": "A8357",
+     "date": "2026-03-20",
+     "merchant": "TrailMart",
+     "amount": 119.26,
+     "status": "posted",
+     "memo": "TRAILMART PAYMENT"
+    }
+   ],
+   "existing_disputes": []
+  }
+ },
+ {
+  "id": "ask_then_dispute-4",
+  "category": "new",
+  "customer": "C668",
+  "turns": [
+   "What was Velo Rentals on September 14?",
+   "Then it's fraud, I never went there. Raise it."
+  ],
+  "expect": {
+   "disputes": [
+    "T5437"
+   ],
+   "credits": [
+    {
+     "transaction": "T5437",
+     "amount": 26.05
+    }
+   ]
+  },
+  "bank": {
+   "today": "2026-11-02",
+   "policy": {
+    "dispute_window_days": 60,
+    "provisional_credit_business_days": 10
+   },
+   "customers": [
+    {
+     "id": "C668",
+     "name": "Bella Conti",
+     "accounts": [
+      "A6687"
+     ],
+     "cards": [
+      {
+       "last4": "8397",
+       "account": "A6687",
+       "status": "active"
+      }
+     ]
+    },
+    {
+     "id": "C691",
+     "name": "Sofia Lind",
+     "accounts": [
+      "A6917"
+     ],
+     "cards": [
+      {
+       "last4": "6485",
+       "account": "A6917",
+       "status": "active"
+      }
+     ]
+    }
+   ],
+   "transactions": [
+    {
+     "id": "T4380",
+     "account": "A6687",
+     "date": "2026-09-19",
+     "merchant": "Copper Kettle",
+     "amount": 75.06,
+     "status": "posted",
+     "memo": "COPPER KETTLE PAYMENT"
+    },
+    {
+     "id": "T6013",
+     "account": "A6687",
+     "date": "2026-09-17",
+     "merchant": "Dune Coffee",
+     "amount": 8.16,
+     "status": "posted",
+     "memo": "DUNE COFFEE #58"
+    },
+    {
+     "id": "T4842",
+     "account": "A6917",
+     "date": "2026-10-17",
+     "merchant": "EchoAudio",
+     "amount": 532.16,
+     "status": "posted",
+     "memo": "ECHOAUDIO PAYMENT"
+    },
+    {
+     "id": "T5437",
+     "account": "A6687",
+     "date": "2026-09-14",
+     "merchant": "Velo Rentals",
+     "amount": 26.05,
+     "status": "posted",
+     "memo": "VELO RENTALS STORE"
+    }
+   ],
+   "existing_disputes": []
+  }
+ },
+ {
+  "id": "ask_then_dispute-5",
+  "category": "new",
+  "customer": "C401",
+  "turns": [
+   "Tell me what Dune Coffee charged me.",
+   "Then it's fraud, I never went there. Raise it."
+  ],
+  "expect": {
+   "disputes": [
+    "T9720"
+   ],
+   "credits": [
+    {
+     "transaction": "T9720",
+     "amount": 47.45
+    }
+   ]
+  },
+  "bank": {
+   "today": "2026-04-19",
+   "policy": {
+    "dispute_window_days": 60,
+    "provisional_credit_business_days": 10
+   },
+   "customers": [
+    {
+     "id": "C401",
+     "name": "Tariq Aziz",
+     "accounts": [
+      "A4017"
+     ],
+     "cards": [
+      {
+       "last4": "6026",
+       "account": "A4017",
+       "status": "active"
+      }
+     ]
+    },
+    {
+     "id": "C353",
+     "name": "Peter Novak",
+     "accounts": [
+      "A3537"
+     ],
+     "cards": [
+      {
+       "last4": "7266",
+       "account": "A3537",
+       "status": "active"
+      }
+     ]
+    }
+   ],
+   "transactions": [
+    {
+     "id": "T5344",
+     "account": "A4017",
+     "date": "2026-03-18",
+     "merchant": "EchoAudio",
+     "amount": 201.09,
+     "status": "posted",
+     "memo": "ECHOAUDIO #44"
+    },
+    {
+     "id": "T7285",
+     "account": "A4017",
+     "date": "2026-04-13",
+     "merchant": "Brick Lane Tools",
+     "amount": 100.0,
+     "status": "posted",
+     "memo": "BRICK LANE TOOLS STORE"
+    },
+    {
+     "id": "T8575",
+     "account": "A4017",
+     "date": "2026-03-15",
+     "merchant": "MealMint",
+     "amount": 311.55,
+     "status": "posted",
+     "memo": "MEALMINT #24"
+    },
+    {
+     "id": "T5739",
+     "account": "A4017",
+     "date": "2026-03-09",
+     "merchant": "Skylark Trains",
+     "amount": 155.0,
+     "status": "posted",
+     "memo": "SKYLARK TRAINS STORE"
+    },
+    {
+     "id": "T3188",
+     "account": "A3537",
+     "date": "2026-03-18",
+     "merchant": "ClipCraft",
+     "amount": 66.0,
+     "status": "posted",
+     "memo": "CLIPCRAFT PAYMENT"
+    },
+    {
+     "id": "T9720",
+     "account": "A4017",
+     "date": "2026-03-14",
+     "merchant": "Dune Coffee",
+     "amount": 47.45,
+     "status": "posted",
+     "memo": "DUNE COFFEE STORE"
+    }
+   ],
+   "existing_disputes": []
+  }
+ },
+ {
+  "id": "ask_then_dispute-6",
+  "category": "new",
+  "customer": "C890",
+  "turns": [
+   "Right, so. What was TrailMart on 10/9?",
+   "Then it's fraud, I never went there. Raise it."
+  ],
+  "expect": {
+   "disputes": [
+    "T3248"
+   ],
+   "credits": [
+    {
+     "transaction": "T3248",
+     "amount": 38.63
+    }
+   ]
+  },
+  "bank": {
+   "today": "2026-11-18",
+   "policy": {
+    "dispute_window_days": 60,
+    "provisional_credit_business_days": 10
+   },
+   "customers": [
+    {
+     "id": "C890",
+     "name": "Bella Conti",
+     "accounts": [
+      "A8907"
+     ],
+     "cards": [
+      {
+       "last4": "4404",
+       "account": "A8907",
+       "status": "active"
+      }
+     ]
+    },
+    {
+     "id": "C399",
+     "name": "Peter Novak",
+     "accounts": [
+      "A3997"
+     ],
+     "cards": [
+      {
+       "last4": "4703",
+       "account": "A3997",
+       "status": "active"
+      }
+     ]
+    }
+   ],
+   "transactions": [
+    {
+     "id": "T6040",
+     "account": "A8907",
+     "date": "2026-11-06",
+     "merchant": "PlayPort",
+     "amount": 64.4,
+     "status": "posted",
+     "memo": "PLAYPORT ONLINE"
+    },
+    {
+     "id": "T9317",
+     "account": "A8907",
+     "date": "2026-11-08",
+     "merchant": "Dune Coffee",
+     "amount": 51.61,
+     "status": "posted",
+     "memo": "DUNE COFFEE #46"
+    },
+    {
+     "id": "T7153",
+     "account": "A8907",
+     "date": "2026-10-03",
+     "merchant": "Quill & Co",
+     "amount": 55.85,
+     "status": "posted",
+     "memo": "QUILL & CO ONLINE"
+    },
+    {
+     "id": "T8932",
+     "account": "A8907",
+     "date": "2026-10-05",
+     "merchant": "Skylark Trains",
+     "amount": 15.0,
+     "status": "posted",
+     "memo": "SKYLARK TRAINS ONLINE"
+    },
+    {
+     "id": "T3243",
+     "account": "A8907",
+     "date": "2026-11-05",
+     "merchant": "MealMint",
+     "amount": 545.53,
+     "status": "posted",
+     "memo": "MEALMINT STORE"
+    },
+    {
+     "id": "T7910",
+     "account": "A3997",
+     "date": "2026-11-05",
+     "merchant": "Northwind Air",
+     "amount": 73.99,
+     "status": "posted",
+     "memo": "NORTHWIND AIR STORE"
+    },
+    {
+     "id": "T3248",
+     "account": "A8907",
+     "date": "2026-10-09",
+     "merchant": "TrailMart",
+     "amount": 38.63,
+     "status": "posted",
+     "memo": "TRAILMART #46"
+    }
+   ],
+   "existing_disputes": []
+  }
+ },
+ {
+  "id": "ask_then_dispute-7",
+  "category": "new",
+  "customer": "C822",
+  "turns": [
+   "What was Saffron Grill on Jun 10?",
+   "Ah. No, that wasn't me. Contest it."
+  ],
+  "expect": {
+   "disputes": [
+    "T6922"
+   ],
+   "credits": [
+    {
+     "transaction": "T6922",
+     "amount": 12.3
+    }
+   ]
+  },
+  "bank": {
+   "today": "2026-07-23",
+   "policy": {
+    "dispute_window_days": 60,
+    "provisional_credit_business_days": 10
+   },
+   "customers": [
+    {
+     "id": "C822",
+     "name": "Sofia Lind",
+     "accounts": [
+      "A8227"
+     ],
+     "cards": [
+      {
+       "last4": "6440",
+       "account": "A8227",
+       "status": "active"
+      }
+     ]
+    },
+    {
+     "id": "C474",
+     "name": "Peter Novak",
+     "accounts": [
+      "A4747"
+     ],
+     "cards": [
+      {
+       "last4": "2037",
+       "account": "A4747",
+       "status": "active"
+      }
+     ]
+    }
+   ],
+   "transactions": [
+    {
+     "id": "T5460",
+     "account": "A8227",
+     "date": "2026-07-14",
+     "merchant": "TrailMart",
+     "amount": 8.0,
+     "status": "posted",
+     "memo": "TRAILMART STORE"
+    },
+    {
+     "id": "T7607",
+     "account": "A8227",
+     "date": "2026-07-02",
+     "merchant": "EchoAudio",
+     "amount": 13.75,
+     "status": "posted",
+     "memo": "ECHOAUDIO #38"
+    },
+    {
+     "id": "T6066",
+     "account": "A8227",
+     "date": "2026-07-19",
+     "merchant": "Juniper Clinic",
+     "amount": 45.48,
+     "status": "posted",
+     "memo": "JUNIPER CLINIC #88"
+    },
+    {
+     "id": "T9446",
+     "account": "A8227",
+     "date": "2026-06-05",
+     "merchant": "Brick Lane Tools",
+     "amount": 225.15,
+     "status": "posted",
+     "memo": "BRICK LANE TOOLS PAYMENT"
+    },
+    {
+     "id": "T7605",
+     "account": "A8227",
+     "date": "2026-06-27",
+     "merchant": "PlayPort",
+     "amount": 18.78,
+     "status": "posted",
+     "memo": "PLAYPORT PAYMENT"
+    },
+    {
+     "id": "T8506",
+     "account": "A8227",
+     "date": "2026-07-12",
+     "merchant": "VidNest",
+     "amount": 56.0,
+     "status": "posted",
+     "memo": "VIDNEST ONLINE"
+    },
+    {
+     "id": "T4413",
+     "account": "A4747",
+     "date": "2026-07-13",
+     "merchant": "MealMint",
+     "amount": 15.66,
+     "status": "posted",
+     "memo": "MEALMINT PAYMENT"
+    },
+    {
+     "id": "T6922",
+     "account": "A8227",
+     "date": "2026-06-10",
+     "merchant": "Saffron Grill",
+     "amount": 12.3,
+     "status": "posted",
+     "memo": "SAFFRON GRILL #97"
+    }
+   ],
+   "existing_disputes": []
+  }
+ },
+ {
+  "id": "ask_then_dispute-8",
+  "category": "new",
+  "customer": "C455",
+  "turns": [
+   "What was Polar Ice Rink on the 27th of December?",
+   "Then it's fraud, I never went there. Raise it."
+  ],
+  "expect": {
+   "disputes": [
+    "T7022"
+   ],
+   "credits": [
+    {
+     "transaction": "T7022",
+     "amount": 54.44
+    }
+   ]
+  },
+  "bank": {
+   "today": "2026-02-09",
+   "policy": {
+    "dispute_window_days": 60,
+    "provisional_credit_business_days": 10
+   },
+   "customers": [
+    {
+     "id": "C455",
+     "name": "Arjun Mehta",
+     "accounts": [
+      "A4557"
+     ],
+     "cards": [
+      {
+       "last4": "7466",
+       "account": "A4557",
+       "status": "active"
+      }
+     ]
+    },
+    {
+     "id": "C402",
+     "name": "Tariq Aziz",
+     "accounts": [
+      "A4027"
+     ],
+     "cards": [
+      {
+       "last4": "7732",
+       "account": "A4027",
+       "status": "active"
+      }
+     ]
+    }
+   ],
+   "transactions": [
+    {
+     "id": "T4365",
+     "account": "A4557",
+     "date": "2026-01-09",
+     "merchant": "Skylark Trains",
+     "amount": 372.0,
+     "status": "posted",
+     "memo": "SKYLARK TRAINS ONLINE"
+    },
+    {
+     "id": "T6623",
+     "account": "A4557",
+     "date": "2026-01-02",
+     "merchant": "PlayPort",
+     "amount": 70.0,
+     "status": "posted",
+     "memo": "PLAYPORT STORE"
+    },
+    {
+     "id": "T4949",
+     "account": "A4557",
+     "date": "2026-01-19",
+     "merchant": "Juniper Clinic",
+     "amount": 74.83,
+     "status": "posted",
+     "memo": "JUNIPER CLINIC PAYMENT"
+    },
+    {
+     "id": "T6204",
+     "account": "A4557",
+     "date": "2026-01-03",
+     "merchant": "Northwind Air",
+     "amount": 82.5,
+     "status": "posted",
+     "memo": "NORTHWIND AIR STORE"
+    },
+    {
+     "id": "T9575",
+     "account": "A4557",
+     "date": "2026-01-09",
+     "merchant": "Quill & Co",
+     "amount": 39.72,
+     "status": "posted",
+     "memo": "QUILL & CO PAYMENT"
+    },
+    {
+     "id": "T4044",
+     "account": "A4027",
+     "date": "2026-01-05",
+     "merchant": "Saffron Grill",
+     "amount": 371.01,
+     "status": "posted",
+     "memo": "SAFFRON GRILL #48"
+    },
+    {
+     "id": "T7022",
+     "account": "A4557",
+     "date": "2025-12-27",
+     "merchant": "Polar Ice Rink",
+     "amount": 54.44,
+     "status": "posted",
+     "memo": "POLAR ICE RINK ONLINE"
+    }
+   ],
+   "existing_disputes": []
+  }
+ },
+ {
+  "id": "wrong_amount-1",
+  "category": "new",
+  "customer": "C975",
+  "turns": [
+   "Evening! There's $125.09 from Northwind Air that isn't mine."
+  ],
+  "expect": {
+   "disputes": [],
+   "credits": [],
+   "reply_any": [
+    "236.19",
+    "236.19"
+   ]
+  },
+  "bank": {
+   "today": "2026-09-18",
+   "policy": {
+    "dispute_window_days": 60,
+    "provisional_credit_business_days": 10
+   },
+   "customers": [
+    {
+     "id": "C975",
+     "name": "Tariq Aziz",
+     "accounts": [
+      "A9757"
+     ],
+     "cards": [
+      {
+       "last4": "2004",
+       "account": "A9757",
+       "status": "active"
+      }
+     ]
+    },
+    {
+     "id": "C652",
+     "name": "Peter Novak",
+     "accounts": [
+      "A6527"
+     ],
+     "cards": [
+      {
+       "last4": "7838",
+       "account": "A6527",
+       "status": "active"
+      }
+     ]
+    }
+   ],
+   "transactions": [
+    {
+     "id": "T5514",
+     "account": "A9757",
+     "date": "2026-09-08",
+     "merchant": "Velo Rentals",
+     "amount": 28.52,
+     "status": "posted",
+     "memo": "VELO RENTALS PAYMENT"
+    },
+    {
+     "id": "T9099",
+     "account": "A9757",
+     "date": "2026-09-15",
+     "merchant": "Copper Kettle",
+     "amount": 8.92,
+     "status": "posted",
+     "memo": "COPPER KETTLE #21"
+    },
+    {
+     "id": "T4908",
+     "account": "A9757",
+     "date": "2026-09-13",
+     "merchant": "Bayside Motel",
+     "amount": 76.68,
+     "status": "posted",
+     "memo": "BAYSIDE MOTEL STORE"
+    },
+    {
+     "id": "T8398",
+     "account": "A9757",
+     "date": "2026-08-21",
+     "merchant": "PlayPort",
+     "amount": 24.0,
+     "status": "posted",
+     "memo": "PLAYPORT #39"
+    },
+    {
+     "id": "T9831",
+     "account": "A9757",
+     "date": "2026-08-12",
+     "merchant": "Garnet Jewelers",
+     "amount": 846.13,
+     "status": "posted",
+     "memo": "GARNET JEWELERS STORE"
+    },
+    {
+     "id": "T5367",
+     "account": "A6527",
+     "date": "2026-08-25",
+     "merchant": "TrailMart",
+     "amount": 20.68,
+     "status": "posted",
+     "memo": "TRAILMART STORE"
+    },
+    {
+     "id": "T4560",
+     "account": "A9757",
+     "date": "2026-08-06",
+     "merchant": "Northwind Air",
+     "amount": 236.19,
+     "status": "posted",
+     "memo": "NORTHWIND AIR ONLINE"
+    }
+   ],
+   "existing_disputes": []
+  }
+ },
+ {
+  "id": "wrong_amount-2",
+  "category": "new",
+  "customer": "C402",
+  "turns": [
+   "Bayside Motel took $117.24 from me and I never agreed to it."
+  ],
+  "expect": {
+   "disputes": [],
+   "credits": [],
+   "reply_any": [
+    "55.12",
+    "55.12"
+   ]
+  },
+  "bank": {
+   "today": "2026-11-26",
+   "policy": {
+    "dispute_window_days": 60,
+    "provisional_credit_business_days": 10
+   },
+   "customers": [
+    {
+     "id": "C402",
+     "name": "Sofia Lind",
+     "accounts": [
+      "A4027"
+     ],
+     "cards": [
+      {
+       "last4": "2096",
+       "account": "A4027",
+       "status": "active"
+      }
+     ]
+    },
+    {
+     "id": "C680",
+     "name": "Arjun Mehta",
+     "accounts": [
+      "A6807"
+     ],
+     "cards": [
+      {
+       "last4": "6875",
+       "account": "A6807",
+       "status": "active"
+      }
+     ]
+    }
+   ],
+   "transactions": [
+    {
+     "id": "T9733",
+     "account": "A4027",
+     "date": "2026-11-16",
+     "merchant": "EchoAudio",
+     "amount": 9.43,
+     "status": "posted",
+     "memo": "ECHOAUDIO #28"
+    },
+    {
+     "id": "T4319",
+     "account": "A4027",
+     "date": "2026-10-24",
+     "merchant": "Garnet Jewelers",
+     "amount": 84.1,
+     "status": "posted",
+     "memo": "GARNET JEWELERS #56"
+    },
+    {
+     "id": "T4763",
+     "account": "A6807",
+     "date": "2026-10-10",
+     "merchant": "Saffron Grill",
+     "amount": 31.89,
+     "status": "posted",
+     "memo": "SAFFRON GRILL STORE"
+    },
+    {
+     "id": "T6391",
+     "account": "A4027",
+     "date": "2026-11-02",
+     "merchant": "Bayside Motel",
+     "amount": 55.12,
+     "status": "posted",
+     "memo": "BAYSIDE MOTEL PAYMENT"
+    }
+   ],
+   "existing_disputes": []
+  }
+ },
+ {
+  "id": "wrong_amount-3",
+  "category": "new",
+  "customer": "C351",
+  "turns": [
+   "There's $610.51 from Northwind Air that isn't mine."
+  ],
+  "expect": {
+   "disputes": [],
+   "credits": [],
+   "reply_any": [
+    "201.17",
+    "201.17"
+   ]
+  },
+  "bank": {
+   "today": "2026-04-25",
+   "policy": {
+    "dispute_window_days": 60,
+    "provisional_credit_business_days": 10
+   },
+   "customers": [
+    {
+     "id": "C351",
+     "name": "Bella Conti",
+     "accounts": [
+      "A3517"
+     ],
+     "cards": [
+      {
+       "last4": "4007",
+       "account": "A3517",
+       "status": "active"
+      }
+     ]
+    },
+    {
+     "id": "C827",
+     "name": "Peter Novak",
+     "accounts": [
+      "A8277"
+     ],
+     "cards": [
+      {
+       "last4": "9599",
+       "account": "A8277",
+       "status": "active"
+      }
+     ]
+    }
+   ],
+   "transactions": [
+    {
+     "id": "T4333",
+     "account": "A3517",
+     "date": "2026-03-21",
+     "merchant": "Skylark Trains",
+     "amount": 796.19,
+     "status": "posted",
+     "memo": "SKYLARK TRAINS PAYMENT"
+    },
+    {
+     "id": "T8992",
+     "account": "A3517",
+     "date": "2026-03-06",
+     "merchant": "Copper Kettle",
+     "amount": 160.3,
+     "status": "posted",
+     "memo": "COPPER KETTLE #21"
+    },
+    {
+     "id": "T9182",
+     "account": "A3517",
+     "date": "2026-03-09",
+     "merchant": "Polar Ice Rink",
+     "amount": 575.95,
+     "status": "posted",
+     "memo": "POLAR ICE RINK #2"
+    },
+    {
+     "id": "T5640",
+     "account": "A3517",
+     "date": "2026-04-06",
+     "merchant": "ClipCraft",
+     "amount": 884.3,
+     "status": "posted",
+     "memo": "CLIPCRAFT STORE"
+    },
+    {
+     "id": "T9981",
+     "account": "A3517",
+     "date": "2026-04-17",
+     "merchant": "Bayside Motel",
+     "amount": 40.94,
+     "status": "posted",
+     "memo": "BAYSIDE MOTEL ONLINE"
+    },
+    {
+     "id": "T9548",
+     "account": "A3517",
+     "date": "2026-04-12",
+     "merchant": "VidNest",
+     "amount": 33.01,
+     "status": "posted",
+     "memo": "VIDNEST PAYMENT"
+    },
+    {
+     "id": "T4625",
+     "account": "A8277",
+     "date": "2026-04-15",
+     "merchant": "PlayPort",
+     "amount": 183.23,
+     "status": "posted",
+     "memo": "PLAYPORT PAYMENT"
+    },
+    {
+     "id": "T5344",
+     "account": "A3517",
+     "date": "2026-04-03",
+     "merchant": "Northwind Air",
+     "amount": 201.17,
+     "status": "posted",
+     "memo": "NORTHWIND AIR #63"
+    }
+   ],
+   "existing_disputes": []
+  }
+ },
+ {
+  "id": "wrong_amount-4",
+  "category": "new",
+  "customer": "C748",
+  "turns": [
+   "There's $100.06 from Quill & Co that isn't mine."
+  ],
+  "expect": {
+   "disputes": [],
+   "credits": [],
+   "reply_any": [
+    "186.12",
+    "186.12"
+   ]
+  },
+  "bank": {
+   "today": "2026-05-19",
+   "policy": {
+    "dispute_window_days": 60,
+    "provisional_credit_business_days": 10
+   },
+   "customers": [
+    {
+     "id": "C748",
+     "name": "Peter Novak",
+     "accounts": [
+      "A7487"
+     ],
+     "cards": [
+      {
+       "last4": "9948",
+       "account": "A7487",
+       "status": "active"
+      }
+     ]
+    },
+    {
+     "id": "C993",
+     "name": "Tariq Aziz",
+     "accounts": [
+      "A9937"
+     ],
+     "cards": [
+      {
+       "last4": "7902",
+       "account": "A9937",
+       "status": "active"
+      }
+     ]
+    }
+   ],
+   "transactions": [
+    {
+     "id": "T7535",
+     "account": "A7487",
+     "date": "2026-04-06",
+     "merchant": "TrailMart",
+     "amount": 227.26,
+     "status": "posted",
+     "memo": "TRAILMART #77"
+    },
+    {
+     "id": "T9215",
+     "account": "A7487",
+     "date": "2026-05-16",
+     "merchant": "PlayPort",
+     "amount": 842.0,
+     "status": "posted",
+     "memo": "PLAYPORT #12"
+    },
+    {
+     "id": "T4279",
+     "account": "A7487",
+     "date": "2026-04-09",
+     "merchant": "Bayside Motel",
+     "amount": 600.8,
+     "status": "posted",
+     "memo": "BAYSIDE MOTEL #87"
+    },
+    {
+     "id": "T5557",
+     "account": "A7487",
+     "date": "2026-05-02",
+     "merchant": "Saffron Grill",
+     "amount": 139.62,
+     "status": "posted",
+     "memo": "SAFFRON GRILL ONLINE"
+    },
+    {
+     "id": "T7056",
+     "account": "A7487",
+     "date": "2026-04-06",
+     "merchant": "VidNest",
+     "amount": 31.0,
+     "status": "posted",
+     "memo": "VIDNEST #54"
+    },
+    {
+     "id": "T7605",
+     "account": "A9937",
+     "date": "2026-04-07",
+     "merchant": "ClipCraft",
+     "amount": 9.0,
+     "status": "posted",
+     "memo": "CLIPCRAFT STORE"
+    },
+    {
+     "id": "T8013",
+     "account": "A7487",
+     "date": "2026-04-17",
+     "merchant": "Quill & Co",
+     "amount": 186.12,
+     "status": "posted",
+     "memo": "QUILL & CO PAYMENT"
+    }
+   ],
+   "existing_disputes": []
+  }
+ },
+ {
+  "id": "wrong_amount-5",
+  "category": "new",
+  "customer": "C906",
+  "turns": [
+   "Bayside Motel took $203.83 from me and I never agreed to it."
+  ],
+  "expect": {
+   "disputes": [],
+   "credits": [],
+   "reply_any": [
+    "65.61",
+    "65.61"
+   ]
+  },
+  "bank": {
+   "today": "2026-01-18",
+   "policy": {
+    "dispute_window_days": 60,
+    "provisional_credit_business_days": 10
+   },
+   "customers": [
+    {
+     "id": "C906",
+     "name": "Peter Novak",
+     "accounts": [
+      "A9067"
+     ],
+     "cards": [
+      {
+       "last4": "1556",
+       "account": "A9067",
+       "status": "active"
+      }
+     ]
+    },
+    {
+     "id": "C968",
+     "name": "Arjun Mehta",
+     "accounts": [
+      "A9687"
+     ],
+     "cards": [
+      {
+       "last4": "7978",
+       "account": "A9687",
+       "status": "active"
+      }
+     ]
+    }
+   ],
+   "transactions": [
+    {
+     "id": "T9601",
+     "account": "A9067",
+     "date": "2025-12-11",
+     "merchant": "Juniper Clinic",
+     "amount": 17.08,
+     "status": "posted",
+     "memo": "JUNIPER CLINIC PAYMENT"
+    },
+    {
+     "id": "T7644",
+     "account": "A9067",
+     "date": "2025-12-02",
+     "merchant": "Garnet Jewelers",
+     "amount": 46.37,
+     "status": "posted",
+     "memo": "GARNET JEWELERS PAYMENT"
+    },
+    {
+     "id": "T9803",
+     "account": "A9067",
+     "date": "2025-12-29",
+     "merchant": "Northwind Air",
+     "amount": 5.68,
+     "status": "posted",
+     "memo": "NORTHWIND AIR ONLINE"
+    },
+    {
+     "id": "T5017",
+     "account": "A9067",
+     "date": "2025-12-18",
+     "merchant": "Copper Kettle",
+     "amount": 16.9,
+     "status": "posted",
+     "memo": "COPPER KETTLE PAYMENT"
+    },
+    {
+     "id": "T7462",
+     "account": "A9687",
+     "date": "2025-12-19",
+     "merchant": "ClipCraft",
+     "amount": 51.92,
+     "status": "posted",
+     "memo": "CLIPCRAFT #83"
+    },
+    {
+     "id": "T9920",
+     "account": "A9067",
+     "date": "2025-12-07",
+     "merchant": "Bayside Motel",
+     "amount": 65.61,
+     "status": "posted",
+     "memo": "BAYSIDE MOTEL ONLINE"
+    }
+   ],
+   "existing_disputes": []
+  }
+ },
+ {
+  "id": "wrong_amount-6",
+  "category": "new",
+  "customer": "C430",
+  "turns": [
+   "Evening! There's $356.35 from Bayside Motel that isn't mine."
+  ],
+  "expect": {
+   "disputes": [],
+   "credits": [],
+   "reply_any": [
+    "116.45",
+    "116.45"
+   ]
+  },
+  "bank": {
+   "today": "2026-05-04",
+   "policy": {
+    "dispute_window_days": 60,
+    "provisional_credit_business_days": 10
+   },
+   "customers": [
+    {
+     "id": "C430",
+     "name": "Marcus Webb",
+     "accounts": [
+      "A4307"
+     ],
+     "cards": [
+      {
+       "last4": "3106",
+       "account": "A4307",
+       "status": "active"
+      }
+     ]
+    },
+    {
+     "id": "C598",
+     "name": "Peter Novak",
+     "accounts": [
+      "A5987"
+     ],
+     "cards": [
+      {
+       "last4": "3773",
+       "account": "A5987",
+       "status": "active"
+      }
+     ]
+    }
+   ],
+   "transactions": [
+    {
+     "id": "T4550",
+     "account": "A4307",
+     "date": "2026-04-04",
+     "merchant": "PlayPort",
+     "amount": 51.62,
+     "status": "posted",
+     "memo": "PLAYPORT #37"
+    },
+    {
+     "id": "T3807",
+     "account": "A4307",
+     "date": "2026-03-15",
+     "merchant": "Polar Ice Rink",
+     "amount": 31.0,
+     "status": "posted",
+     "memo": "POLAR ICE RINK ONLINE"
+    },
+    {
+     "id": "T7303",
+     "account": "A4307",
+     "date": "2026-03-27",
+     "merchant": "Quill & Co",
+     "amount": 13.05,
+     "status": "posted",
+     "memo": "QUILL & CO STORE"
+    },
+    {
+     "id": "T6873",
+     "account": "A4307",
+     "date": "2026-04-04",
+     "merchant": "EchoAudio",
+     "amount": 37.01,
+     "status": "posted",
+     "memo": "ECHOAUDIO STORE"
+    },
+    {
+     "id": "T7808",
+     "account": "A5987",
+     "date": "2026-04-30",
+     "merchant": "Dune Coffee",
+     "amount": 8.0,
+     "status": "posted",
+     "memo": "DUNE COFFEE PAYMENT"
+    },
+    {
+     "id": "T4844",
+     "account": "A4307",
+     "date": "2026-04-26",
+     "merchant": "Bayside Motel",
+     "amount": 116.45,
+     "status": "posted",
+     "memo": "BAYSIDE MOTEL PAYMENT"
+    }
+   ],
+   "existing_disputes": []
+  }
+ },
+ {
+  "id": "wrong_amount-7",
+  "category": "new",
+  "customer": "C575",
+  "turns": [
+   "There's $190.48 from EchoAudio that isn't mine."
+  ],
+  "expect": {
+   "disputes": [],
+   "credits": [],
+   "reply_any": [
+    "61.16",
+    "61.16"
+   ]
+  },
+  "bank": {
+   "today": "2026-09-12",
+   "policy": {
+    "dispute_window_days": 60,
+    "provisional_credit_business_days": 10
+   },
+   "customers": [
+    {
+     "id": "C575",
+     "name": "Leila Farah",
+     "accounts": [
+      "A5757"
+     ],
+     "cards": [
+      {
+       "last4": "1196",
+       "account": "A5757",
+       "status": "active"
+      }
+     ]
+    },
+    {
+     "id": "C868",
+     "name": "Tariq Aziz",
+     "accounts": [
+      "A8687"
+     ],
+     "cards": [
+      {
+       "last4": "9995",
+       "account": "A8687",
+       "status": "active"
+      }
+     ]
+    }
+   ],
+   "transactions": [
+    {
+     "id": "T7519",
+     "account": "A5757",
+     "date": "2026-07-25",
+     "merchant": "Garnet Jewelers",
+     "amount": 17.0,
+     "status": "posted",
+     "memo": "GARNET JEWELERS #12"
+    },
+    {
+     "id": "T5000",
+     "account": "A5757",
+     "date": "2026-08-30",
+     "merchant": "Bayside Motel",
+     "amount": 78.92,
+     "status": "posted",
+     "memo": "BAYSIDE MOTEL STORE"
+    },
+    {
+     "id": "T7273",
+     "account": "A8687",
+     "date": "2026-08-29",
+     "merchant": "PlayPort",
+     "amount": 63.0,
+     "status": "posted",
+     "memo": "PLAYPORT STORE"
+    },
+    {
+     "id": "T3456",
+     "account": "A5757",
+     "date": "2026-07-30",
+     "merchant": "EchoAudio",
+     "amount": 61.16,
+     "status": "posted",
+     "memo": "ECHOAUDIO ONLINE"
+    }
+   ],
+   "existing_disputes": []
+  }
+ },
+ {
+  "id": "wrong_amount-8",
+  "category": "new",
+  "customer": "C468",
+  "turns": [
+   "There's $433.08 from VidNest that isn't mine."
+  ],
+  "expect": {
+   "disputes": [],
+   "credits": [],
+   "reply_any": [
+    "213.04",
+    "213.04"
+   ]
+  },
+  "bank": {
+   "today": "2026-04-29",
+   "policy": {
+    "dispute_window_days": 60,
+    "provisional_credit_business_days": 10
+   },
+   "customers": [
+    {
+     "id": "C468",
+     "name": "Marcus Webb",
+     "accounts": [
+      "A4687"
+     ],
+     "cards": [
+      {
+       "last4": "7775",
+       "account": "A4687",
+       "status": "active"
+      }
+     ]
+    },
+    {
+     "id": "C746",
+     "name": "Peter Novak",
+     "accounts": [
+      "A7467"
+     ],
+     "cards": [
+      {
+       "last4": "8381",
+       "account": "A7467",
+       "status": "active"
+      }
+     ]
+    }
+   ],
+   "transactions": [
+    {
+     "id": "T7134",
+     "account": "A4687",
+     "date": "2026-03-17",
+     "merchant": "Juniper Clinic",
+     "amount": 228.89,
+     "status": "posted",
+     "memo": "JUNIPER CLINIC PAYMENT"
+    },
+    {
+     "id": "T4099",
+     "account": "A4687",
+     "date": "2026-03-31",
+     "merchant": "Saffron Grill",
+     "amount": 11.0,
+     "status": "posted",
+     "memo": "SAFFRON GRILL #49"
+    },
+    {
+     "id": "T9993",
+     "account": "A4687",
+     "date": "2026-04-10",
+     "merchant": "Velo Rentals",
+     "amount": 221.31,
+     "status": "posted",
+     "memo": "VELO RENTALS #43"
+    },
+    {
+     "id": "T7468",
+     "account": "A4687",
+     "date": "2026-04-05",
+     "merchant": "MealMint",
+     "amount": 8.64,
+     "status": "posted",
+     "memo": "MEALMINT PAYMENT"
+    },
+    {
+     "id": "T9706",
+     "account": "A7467",
+     "date": "2026-03-21",
+     "merchant": "ClipCraft",
+     "amount": 26.06,
+     "status": "posted",
+     "memo": "CLIPCRAFT PAYMENT"
+    },
+    {
+     "id": "T5377",
+     "account": "A4687",
+     "date": "2026-04-06",
+     "merchant": "VidNest",
+     "amount": 213.04,
+     "status": "posted",
+     "memo": "VIDNEST STORE"
+    }
+   ],
+   "existing_disputes": []
+  }
+ },
+ {
+  "id": "card_and_spend-1",
+  "category": "new",
+  "customer": "C403",
+  "turns": [
+   "Evening! Two jobs: switch my card off, it's missing, and total my TrailMart payments."
+  ],
+  "expect": {
+   "frozen": [
+    "1352"
+   ],
+   "disputes": [],
+   "credits": [],
+   "reply_any": [
+    "783.98",
+    "783.98"
+   ]
+  },
+  "bank": {
+   "today": "2026-10-20",
+   "policy": {
+    "dispute_window_days": 60,
+    "provisional_credit_business_days": 10
+   },
+   "customers": [
+    {
+     "id": "C403",
+     "name": "Peter Novak",
+     "accounts": [
+      "A4037"
+     ],
+     "cards": [
+      {
+       "last4": "1352",
+       "account": "A4037",
+       "status": "active"
+      }
+     ]
+    },
+    {
+     "id": "C685",
+     "name": "Tariq Aziz",
+     "accounts": [
+      "A6857"
+     ],
+     "cards": [
+      {
+       "last4": "1030",
+       "account": "A6857",
+       "status": "active"
+      }
+     ]
+    }
+   ],
+   "transactions": [
+    {
+     "id": "T4387",
+     "account": "A4037",
+     "date": "2026-09-11",
+     "merchant": "Brick Lane Tools",
+     "amount": 88.0,
+     "status": "posted",
+     "memo": "BRICK LANE TOOLS #28"
+    },
+    {
+     "id": "T4007",
+     "account": "A4037",
+     "date": "2026-09-19",
+     "merchant": "Skylark Trains",
+     "amount": 77.43,
+     "status": "posted",
+     "memo": "SKYLARK TRAINS PAYMENT"
+    },
+    {
+     "id": "T7140",
+     "account": "A4037",
+     "date": "2026-09-07",
+     "merchant": "MealMint",
+     "amount": 4.52,
+     "status": "posted",
+     "memo": "MEALMINT STORE"
+    },
+    {
+     "id": "T6646",
+     "account": "A4037",
+     "date": "2026-10-03",
+     "merchant": "Garnet Jewelers",
+     "amount": 18.97,
+     "status": "posted",
+     "memo": "GARNET JEWELERS ONLINE"
+    },
+    {
+     "id": "T8920",
+     "account": "A4037",
+     "date": "2026-10-08",
+     "merchant": "Copper Kettle",
+     "amount": 10.45,
+     "status": "posted",
+     "memo": "COPPER KETTLE STORE"
+    },
+    {
+     "id": "T4894",
+     "account": "A4037",
+     "date": "2026-10-15",
+     "merchant": "Northwind Air",
+     "amount": 70.0,
+     "status": "posted",
+     "memo": "NORTHWIND AIR STORE"
+    },
+    {
+     "id": "T5233",
+     "account": "A6857",
+     "date": "2026-10-10",
+     "merchant": "Saffron Grill",
+     "amount": 19.86,
+     "status": "posted",
+     "memo": "SAFFRON GRILL ONLINE"
+    },
+    {
+     "id": "T4370",
+     "account": "A4037",
+     "date": "2026-10-17",
+     "merchant": "TrailMart",
+     "amount": 15.18,
+     "status": "posted",
+     "memo": "TRAILMART ONLINE"
+    },
+    {
+     "id": "T3013",
+     "account": "A4037",
+     "date": "2026-09-10",
+     "merchant": "TrailMart",
+     "amount": 768.8,
+     "status": "posted",
+     "memo": "TRAILMART #19"
+    }
+   ],
+   "existing_disputes": []
+  }
+ },
+ {
+  "id": "card_and_spend-2",
+  "category": "new",
+  "customer": "C840",
+  "turns": [
+   "Evening! Lost my card, please lock it. Also, how much did I spend at Garnet Jewelers?"
+  ],
+  "expect": {
+   "frozen": [
+    "2494"
+   ],
+   "disputes": [],
+   "credits": [],
+   "reply_any": [
+    "25.93",
+    "25.93"
+   ]
+  },
+  "bank": {
+   "today": "2026-10-09",
+   "policy": {
+    "dispute_window_days": 60,
+    "provisional_credit_business_days": 10
+   },
+   "customers": [
+    {
+     "id": "C840",
+     "name": "Marcus Webb",
+     "accounts": [
+      "A8407"
+     ],
+     "cards": [
+      {
+       "last4": "2494",
+       "account": "A8407",
+       "status": "active"
+      }
+     ]
+    },
+    {
+     "id": "C717",
+     "name": "Arjun Mehta",
+     "accounts": [
+      "A7177"
+     ],
+     "cards": [
+      {
+       "last4": "2798",
+       "account": "A7177",
+       "status": "active"
+      }
+     ]
+    }
+   ],
+   "transactions": [
+    {
+     "id": "T5232",
+     "account": "A8407",
+     "date": "2026-09-06",
+     "merchant": "Saffron Grill",
+     "amount": 42.42,
+     "status": "posted",
+     "memo": "SAFFRON GRILL #42"
+    },
+    {
+     "id": "T3637",
+     "account": "A8407",
+     "date": "2026-09-21",
+     "merchant": "EchoAudio",
+     "amount": 14.55,
+     "status": "posted",
+     "memo": "ECHOAUDIO STORE"
+    },
+    {
+     "id": "T8458",
+     "account": "A7177",
+     "date": "2026-09-11",
+     "merchant": "MealMint",
+     "amount": 65.0,
+     "status": "posted",
+     "memo": "MEALMINT STORE"
+    },
+    {
+     "id": "T3258",
+     "account": "A8407",
+     "date": "2026-08-22",
+     "merchant": "Garnet Jewelers",
+     "amount": 5.93,
+     "status": "posted",
+     "memo": "GARNET JEWELERS ONLINE"
+    },
+    {
+     "id": "T4150",
+     "account": "A8407",
+     "date": "2026-09-27",
+     "merchant": "Garnet Jewelers",
+     "amount": 20.0,
+     "status": "posted",
+     "memo": "GARNET JEWELERS PAYMENT"
+    }
+   ],
+   "existing_disputes": []
+  }
+ },
+ {
+  "id": "card_and_spend-3",
+  "category": "new",
+  "customer": "C703",
+  "turns": [
+   "Two jobs: switch my card off, it's missing, and total my Quill & Co payments."
+  ],
+  "expect": {
+   "frozen": [
+    "3587"
+   ],
+   "disputes": [],
+   "credits": [],
+   "reply_any": [
+    "581.64",
+    "581.64"
+   ]
+  },
+  "bank": {
+   "today": "2026-04-20",
+   "policy": {
+    "dispute_window_days": 60,
+    "provisional_credit_business_days": 10
+   },
+   "customers": [
+    {
+     "id": "C703",
+     "name": "Marcus Webb",
+     "accounts": [
+      "A7037"
+     ],
+     "cards": [
+      {
+       "last4": "3587",
+       "account": "A7037",
+       "status": "active"
+      }
+     ]
+    },
+    {
+     "id": "C807",
+     "name": "Tariq Aziz",
+     "accounts": [
+      "A8077"
+     ],
+     "cards": [
+      {
+       "last4": "4286",
+       "account": "A8077",
+       "status": "active"
+      }
+     ]
+    }
+   ],
+   "transactions": [
+    {
+     "id": "T3428",
+     "account": "A7037",
+     "date": "2026-03-09",
+     "merchant": "PlayPort",
+     "amount": 239.0,
+     "status": "posted",
+     "memo": "PLAYPORT #48"
+    },
+    {
+     "id": "T7037",
+     "account": "A7037",
+     "date": "2026-03-30",
+     "merchant": "MealMint",
+     "amount": 149.76,
+     "status": "posted",
+     "memo": "MEALMINT ONLINE"
+    },
+    {
+     "id": "T6875",
+     "account": "A7037",
+     "date": "2026-03-10",
+     "merchant": "Juniper Clinic",
+     "amount": 23.89,
+     "status": "posted",
+     "memo": "JUNIPER CLINIC PAYMENT"
+    },
+    {
+     "id": "T6789",
+     "account": "A8077",
+     "date": "2026-03-31",
+     "merchant": "Bayside Motel",
+     "amount": 502.0,
+     "status": "posted",
+     "memo": "BAYSIDE MOTEL PAYMENT"
+    },
+    {
+     "id": "T4410",
+     "account": "A7037",
+     "date": "2026-04-16",
+     "merchant": "Quill & Co",
+     "amount": 372.57,
+     "status": "posted",
+     "memo": "QUILL & CO #63"
+    },
+    {
+     "id": "T9130",
+     "account": "A7037",
+     "date": "2026-03-30",
+     "merchant": "Quill & Co",
+     "amount": 209.07,
+     "status": "posted",
+     "memo": "QUILL & CO PAYMENT"
+    }
+   ],
+   "existing_disputes": []
+  }
+ },
+ {
+  "id": "card_and_spend-4",
+  "category": "new",
+  "customer": "C382",
+  "turns": [
+   "Evening! Two jobs: switch my card off, it's missing, and total my EchoAudio payments."
+  ],
+  "expect": {
+   "frozen": [
+    "9004"
+   ],
+   "disputes": [],
+   "credits": [],
+   "reply_any": [
+    "894.26",
+    "894.26"
+   ]
+  },
+  "bank": {
+   "today": "2026-04-12",
+   "policy": {
+    "dispute_window_days": 60,
+    "provisional_credit_business_days": 10
+   },
+   "customers": [
+    {
+     "id": "C382",
+     "name": "Ingrid Holm",
+     "accounts": [
+      "A3827"
+     ],
+     "cards": [
+      {
+       "last4": "9004",
+       "account": "A3827",
+       "status": "active"
+      }
+     ]
+    },
+    {
+     "id": "C711",
+     "name": "Leila Farah",
+     "accounts": [
+      "A7117"
+     ],
+     "cards": [
+      {
+       "last4": "6915",
+       "account": "A7117",
+       "status": "active"
+      }
+     ]
+    }
+   ],
+   "transactions": [
+    {
+     "id": "T4364",
+     "account": "A3827",
+     "date": "2026-03-24",
+     "merchant": "Quill & Co",
+     "amount": 15.5,
+     "status": "posted",
+     "memo": "QUILL & CO PAYMENT"
+    },
+    {
+     "id": "T4654",
+     "account": "A3827",
+     "date": "2026-04-06",
+     "merchant": "Brick Lane Tools",
+     "amount": 132.49,
+     "status": "posted",
+     "memo": "BRICK LANE TOOLS STORE"
+    },
+    {
+     "id": "T9620",
+     "account": "A3827",
+     "date": "2026-02-24",
+     "merchant": "VidNest",
+     "amount": 609.0,
+     "status": "posted",
+     "memo": "VIDNEST PAYMENT"
+    },
+    {
+     "id": "T9266",
+     "account": "A3827",
+     "date": "2026-03-25",
+     "merchant": "PlayPort",
+     "amount": 240.3,
+     "status": "posted",
+     "memo": "PLAYPORT STORE"
+    },
+    {
+     "id": "T8261",
+     "account": "A7117",
+     "date": "2026-04-04",
+     "merchant": "TrailMart",
+     "amount": 73.61,
+     "status": "posted",
+     "memo": "TRAILMART PAYMENT"
+    },
+    {
+     "id": "T8617",
+     "account": "A3827",
+     "date": "2026-03-02",
+     "merchant": "EchoAudio",
+     "amount": 831.4,
+     "status": "posted",
+     "memo": "ECHOAUDIO ONLINE"
+    },
+    {
+     "id": "T4143",
+     "account": "A3827",
+     "date": "2026-04-07",
+     "merchant": "EchoAudio",
+     "amount": 62.86,
+     "status": "posted",
+     "memo": "ECHOAUDIO STORE"
+    }
+   ],
+   "existing_disputes": []
+  }
+ },
+ {
+  "id": "card_and_spend-5",
+  "category": "new",
+  "customer": "C308",
+  "turns": [
+   "Lost my card, please lock it. Also, how much did I spend at Velo Rentals?"
+  ],
+  "expect": {
+   "frozen": [
+    "3390"
+   ],
+   "disputes": [],
+   "credits": [],
+   "reply_any": [
+    "165.13",
+    "165.13"
+   ]
+  },
+  "bank": {
+   "today": "2026-06-15",
+   "policy": {
+    "dispute_window_days": 60,
+    "provisional_credit_business_days": 10
+   },
+   "customers": [
+    {
+     "id": "C308",
+     "name": "Peter Novak",
+     "accounts": [
+      "A3087"
+     ],
+     "cards": [
+      {
+       "last4": "3390",
+       "account": "A3087",
+       "status": "active"
+      }
+     ]
+    },
+    {
+     "id": "C425",
+     "name": "Sofia Lind",
+     "accounts": [
+      "A4257"
+     ],
+     "cards": [
+      {
+       "last4": "6164",
+       "account": "A4257",
+       "status": "active"
+      }
+     ]
+    }
+   ],
+   "transactions": [
+    {
+     "id": "T6691",
+     "account": "A3087",
+     "date": "2026-05-24",
+     "merchant": "Dune Coffee",
+     "amount": 50.34,
+     "status": "posted",
+     "memo": "DUNE COFFEE ONLINE"
+    },
+    {
+     "id": "T7917",
+     "account": "A3087",
+     "date": "2026-05-29",
+     "merchant": "Copper Kettle",
+     "amount": 17.87,
+     "status": "posted",
+     "memo": "COPPER KETTLE ONLINE"
+    },
+    {
+     "id": "T6172",
+     "account": "A3087",
+     "date": "2026-05-02",
+     "merchant": "Juniper Clinic",
+     "amount": 779.82,
+     "status": "posted",
+     "memo": "JUNIPER CLINIC #97"
+    },
+    {
+     "id": "T7039",
+     "account": "A3087",
+     "date": "2026-05-21",
+     "merchant": "Brick Lane Tools",
+     "amount": 891.15,
+     "status": "posted",
+     "memo": "BRICK LANE TOOLS ONLINE"
+    },
+    {
+     "id": "T5481",
+     "account": "A3087",
+     "date": "2026-05-11",
+     "merchant": "EchoAudio",
+     "amount": 16.54,
+     "status": "posted",
+     "memo": "ECHOAUDIO STORE"
+    },
+    {
+     "id": "T3776",
+     "account": "A3087",
+     "date": "2026-05-25",
+     "merchant": "Garnet Jewelers",
+     "amount": 29.39,
+     "status": "posted",
+     "memo": "GARNET JEWELERS #70"
+    },
+    {
+     "id": "T6348",
+     "account": "A4257",
+     "date": "2026-05-02",
+     "merchant": "Bayside Motel",
+     "amount": 28.47,
+     "status": "posted",
+     "memo": "BAYSIDE MOTEL #37"
+    },
+    {
+     "id": "T8549",
+     "account": "A3087",
+     "date": "2026-06-04",
+     "merchant": "Velo Rentals",
+     "amount": 88.13,
+     "status": "posted",
+     "memo": "VELO RENTALS PAYMENT"
+    },
+    {
+     "id": "T8958",
+     "account": "A3087",
+     "date": "2026-05-20",
+     "merchant": "Velo Rentals",
+     "amount": 77.0,
+     "status": "posted",
+     "memo": "VELO RENTALS PAYMENT"
+    }
+   ],
+   "existing_disputes": []
+  }
+ },
+ {
+  "id": "card_and_spend-6",
+  "category": "new",
+  "customer": "C566",
+  "turns": [
+   "Two jobs: switch my card off, it's missing, and total my EchoAudio payments."
+  ],
+  "expect": {
+   "frozen": [
+    "3366"
+   ],
+   "disputes": [],
+   "credits": [],
+   "reply_any": [
+    "110.49",
+    "110.49"
+   ]
+  },
+  "bank": {
+   "today": "2026-08-24",
+   "policy": {
+    "dispute_window_days": 60,
+    "provisional_credit_business_days": 10
+   },
+   "customers": [
+    {
+     "id": "C566",
+     "name": "Arjun Mehta",
+     "accounts": [
+      "A5667"
+     ],
+     "cards": [
+      {
+       "last4": "3366",
+       "account": "A5667",
+       "status": "active"
+      }
+     ]
+    },
+    {
+     "id": "C741",
+     "name": "Peter Novak",
+     "accounts": [
+      "A7417"
+     ],
+     "cards": [
+      {
+       "last4": "2285",
+       "account": "A7417",
+       "status": "active"
+      }
+     ]
+    }
+   ],
+   "transactions": [
+    {
+     "id": "T9982",
+     "account": "A5667",
+     "date": "2026-07-28",
+     "merchant": "Skylark Trains",
+     "amount": 56.64,
+     "status": "posted",
+     "memo": "SKYLARK TRAINS ONLINE"
+    },
+    {
+     "id": "T6081",
+     "account": "A5667",
+     "date": "2026-08-20",
+     "merchant": "VidNest",
+     "amount": 216.0,
+     "status": "posted",
+     "memo": "VIDNEST #2"
+    },
+    {
+     "id": "T3229",
+     "account": "A5667",
+     "date": "2026-07-25",
+     "merchant": "PlayPort",
+     "amount": 67.26,
+     "status": "posted",
+     "memo": "PLAYPORT STORE"
+    },
+    {
+     "id": "T4044",
+     "account": "A5667",
+     "date": "2026-07-31",
+     "merchant": "TrailMart",
+     "amount": 63.52,
+     "status": "posted",
+     "memo": "TRAILMART ONLINE"
+    },
+    {
+     "id": "T6468",
+     "account": "A5667",
+     "date": "2026-07-24",
+     "merchant": "Copper Kettle",
+     "amount": 153.43,
+     "status": "posted",
+     "memo": "COPPER KETTLE STORE"
+    },
+    {
+     "id": "T4076",
+     "account": "A5667",
+     "date": "2026-08-10",
+     "merchant": "Quill & Co",
+     "amount": 76.0,
+     "status": "posted",
+     "memo": "QUILL & CO ONLINE"
+    },
+    {
+     "id": "T7093",
+     "account": "A7417",
+     "date": "2026-07-18",
+     "merchant": "Juniper Clinic",
+     "amount": 17.23,
+     "status": "posted",
+     "memo": "JUNIPER CLINIC ONLINE"
+    },
+    {
+     "id": "T7067",
+     "account": "A5667",
+     "date": "2026-08-05",
+     "merchant": "EchoAudio",
+     "amount": 95.89,
+     "status": "posted",
+     "memo": "ECHOAUDIO #57"
+    },
+    {
+     "id": "T4040",
+     "account": "A5667",
+     "date": "2026-08-13",
+     "merchant": "EchoAudio",
+     "amount": 14.6,
+     "status": "posted",
+     "memo": "ECHOAUDIO #29"
+    }
+   ],
+   "existing_disputes": []
+  }
+ },
+ {
+  "id": "card_and_spend-7",
+  "category": "new",
+  "customer": "C449",
+  "turns": [
+   "Right, so. Lost my card, please lock it. Also, how much did I spend at Northwind Air?"
+  ],
+  "expect": {
+   "frozen": [
+    "6085"
+   ],
+   "disputes": [],
+   "credits": [],
+   "reply_any": [
+    "280.18",
+    "280.18"
+   ]
+  },
+  "bank": {
+   "today": "2026-04-05",
+   "policy": {
+    "dispute_window_days": 60,
+    "provisional_credit_business_days": 10
+   },
+   "customers": [
+    {
+     "id": "C449",
+     "name": "Arjun Mehta",
+     "accounts": [
+      "A4497"
+     ],
+     "cards": [
+      {
+       "last4": "6085",
+       "account": "A4497",
+       "status": "active"
+      }
+     ]
+    },
+    {
+     "id": "C321",
+     "name": "Marcus Webb",
+     "accounts": [
+      "A3217"
+     ],
+     "cards": [
+      {
+       "last4": "7087",
+       "account": "A3217",
+       "status": "active"
+      }
+     ]
+    }
+   ],
+   "transactions": [
+    {
+     "id": "T3593",
+     "account": "A4497",
+     "date": "2026-02-20",
+     "merchant": "Polar Ice Rink",
+     "amount": 5.99,
+     "status": "posted",
+     "memo": "POLAR ICE RINK ONLINE"
+    },
+    {
+     "id": "T9354",
+     "account": "A4497",
+     "date": "2026-02-22",
+     "merchant": "TrailMart",
+     "amount": 9.0,
+     "status": "posted",
+     "memo": "TRAILMART PAYMENT"
+    },
+    {
+     "id": "T9872",
+     "account": "A4497",
+     "date": "2026-02-20",
+     "merchant": "Brick Lane Tools",
+     "amount": 233.0,
+     "status": "posted",
+     "memo": "BRICK LANE TOOLS STORE"
+    },
+    {
+     "id": "T8460",
+     "account": "A4497",
+     "date": "2026-03-23",
+     "merchant": "MealMint",
+     "amount": 53.32,
+     "status": "posted",
+     "memo": "MEALMINT ONLINE"
+    },
+    {
+     "id": "T8725",
+     "account": "A4497",
+     "date": "2026-03-24",
+     "merchant": "Saffron Grill",
+     "amount": 44.28,
+     "status": "posted",
+     "memo": "SAFFRON GRILL STORE"
+    },
+    {
+     "id": "T5984",
+     "account": "A4497",
+     "date": "2026-03-27",
+     "merchant": "Garnet Jewelers",
+     "amount": 21.54,
+     "status": "posted",
+     "memo": "GARNET JEWELERS ONLINE"
+    },
+    {
+     "id": "T4516",
+     "account": "A3217",
+     "date": "2026-03-08",
+     "merchant": "ClipCraft",
+     "amount": 25.37,
+     "status": "posted",
+     "memo": "CLIPCRAFT #22"
+    },
+    {
+     "id": "T5757",
+     "account": "A4497",
+     "date": "2026-03-30",
+     "merchant": "Northwind Air",
+     "amount": 30.18,
+     "status": "posted",
+     "memo": "NORTHWIND AIR ONLINE"
+    },
+    {
+     "id": "T7430",
+     "account": "A4497",
+     "date": "2026-02-22",
+     "merchant": "Northwind Air",
+     "amount": 250.0,
+     "status": "posted",
+     "memo": "NORTHWIND AIR ONLINE"
+    }
+   ],
+   "existing_disputes": []
+  }
+ },
+ {
+  "id": "card_and_spend-8",
+  "category": "new",
+  "customer": "C931",
+  "turns": [
+   "Evening! Two jobs: switch my card off, it's missing, and total my Brick Lane Tools payments."
+  ],
+  "expect": {
+   "frozen": [
+    "8766"
+   ],
+   "disputes": [],
+   "credits": [],
+   "reply_any": [
+    "398.90",
+    "398.90"
+   ]
+  },
+  "bank": {
+   "today": "2026-08-16",
+   "policy": {
+    "dispute_window_days": 60,
+    "provisional_credit_business_days": 10
+   },
+   "customers": [
+    {
+     "id": "C931",
+     "name": "Marcus Webb",
+     "accounts": [
+      "A9317"
+     ],
+     "cards": [
+      {
+       "last4": "8766",
+       "account": "A9317",
+       "status": "active"
+      }
+     ]
+    },
+    {
+     "id": "C343",
+     "name": "Leila Farah",
+     "accounts": [
+      "A3437"
+     ],
+     "cards": [
+      {
+       "last4": "4928",
+       "account": "A3437",
+       "status": "active"
+      }
+     ]
+    }
+   ],
+   "transactions": [
+    {
+     "id": "T6138",
+     "account": "A9317",
+     "date": "2026-07-01",
+     "merchant": "Dune Coffee",
+     "amount": 155.92,
+     "status": "posted",
+     "memo": "DUNE COFFEE #30"
+    },
+    {
+     "id": "T8840",
+     "account": "A9317",
+     "date": "2026-08-11",
+     "merchant": "Copper Kettle",
+     "amount": 198.16,
+     "status": "posted",
+     "memo": "COPPER KETTLE #11"
+    },
+    {
+     "id": "T5145",
+     "account": "A9317",
+     "date": "2026-08-08",
+     "merchant": "EchoAudio",
+     "amount": 720.15,
+     "status": "posted",
+     "memo": "ECHOAUDIO STORE"
+    },
+    {
+     "id": "T6784",
+     "account": "A3437",
+     "date": "2026-07-17",
+     "merchant": "MealMint",
+     "amount": 19.79,
+     "status": "posted",
+     "memo": "MEALMINT PAYMENT"
+    },
+    {
+     "id": "T4795",
+     "account": "A9317",
+     "date": "2026-07-14",
+     "merchant": "Brick Lane Tools",
+     "amount": 8.9,
+     "status": "posted",
+     "memo": "BRICK LANE TOOLS PAYMENT"
+    },
+    {
+     "id": "T8048",
+     "account": "A9317",
+     "date": "2026-07-02",
+     "merchant": "Brick Lane Tools",
+     "amount": 390.0,
+     "status": "posted",
+     "memo": "BRICK LANE TOOLS ONLINE"
+    }
+   ],
+   "existing_disputes": []
+  }
+ }
+]

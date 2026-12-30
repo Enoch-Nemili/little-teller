@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Little Teller · Enoch Das Nemili</title>
+<meta name="description" content="I trained a small AI model on my laptop to do one bank job. It beat a model over four times its size, and then failed the last rule I set for it. Read its real answers.">
+<meta name="author" content="Enoch Das Nemili">
+<meta name="theme-color" content="#1d4d3e">
+<link rel="canonical" href="https://enoch-nemili.github.io/little-teller/">
+<link rel="icon" type="image/svg+xml" href="assets/icon.svg">
+<meta property="og:title" content="Little Teller">
+<meta property="og:description" content="A small AI model goes to bank school. It beat a model over four times its size, then failed one of its final rules.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://enoch-nemili.github.io/little-teller/">
+<meta property="og:image" content="https://enoch-nemili.github.io/little-teller/social-preview.png">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareSourceCode","name":"Little Teller","url":"https://enoch-nemili.github.io/little-teller/","codeRepository":"https://github.com/Enoch-Nemili/little-teller","author":{"@type":"Person","name":"Enoch Das Nemili","url":"https://enoch-nemili.github.io/"}}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Cabin+Sketch:wght@400;700&family=Gochi+Hand&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="skip-link" href="#content">Skip to the content</a>
+<noscript><p class="needs-js">The interactive parts of this page need JavaScript turned on.</p></noscript>
+<nav class="topnav" aria-label="Page"><a class="me" href="https://enoch-nemili.github.io/">Enoch Das Nemili</a><div><a href="#mark">Mark its homework</a><a href="#report">Report card</a><a href="#wrong">What went wrong</a><a class="gh" href="https://github.com/Enoch-Nemili/little-teller">GitHub</a></div></nav>
+<main id="content" tabindex="-1">
+<header class="board" id="board">
+  <div class="top"><h1>A small AI goes to bank school</h1><p>I trained a 1.5-billion-number model on my laptop to handle disputed card charges. Round one taught it to act. Round two had to teach it when not to.</p></div>
+  <div class="lines" id="lines" aria-hidden="true"></div>
+  <svg id="curve" viewBox="0 0 420 190" role="img" aria-label="Its mistakes on practice questions fall from 1.07 to 0.02 over 1,440 lessons."></svg>
+  <canvas id="dust" aria-hidden="true"></canvas>
+  <div class="desk"><label for="lessons"><b id="count">0</b> of 1,440 lessons</label><input type="range" id="lessons" min="0" max="1440" step="10" value="0"><p id="told" aria-live="polite"></p><div class="tools"><button type="button" id="play">Practise</button><button type="button" id="wipe">Wipe the board</button></div></div>
+</header>
+
+<section id="mark"><div class="wrap">
+  <h2>Same customer, four answers</h2>
+  <p class="lead">These are saved replies from the real tests, word for word. The bank, its shops and its customers are made up.</p>
+  <div class="tabs" id="talks" role="tablist" aria-label="Conversations"></div>
+  <div class="cust" id="cust"></div>
+  <div class="sheets" id="sheets"></div>
+  <p class="note" id="note"></p>
+</div></section>
+
+<section id="race"><div class="wrap split">
+  <div><h2>Small and quick</h2><p class="lead">It runs on a laptop with no internet. On the everyday test it averaged one second per conversation. The bigger model took 4.7.</p><button type="button" id="go">Race them</button></div>
+  <div class="lanes" aria-hidden="true"><div class="lane"><span>Little Teller</span><i class="desk1" id="r1"></i><b id="t1">0.0 s</b></div><div class="lane"><span>The 7B model</span><i class="desk2" id="r2"></i><b id="t2">0.0 s</b></div></div>
+</div></section>
+
+<section id="report"><div class="wrap">
+  <h2>Report card</h2>
+  <div class="scroll"><table><thead><tr><th scope="col">Conversations handled correctly</th><th scope="col">Before</th><th scope="col">Round 1</th><th scope="col">Round 2</th><th scope="col">7B model, no training</th></tr></thead><tbody>
+  <tr><th scope="row">Everyday requests, new wording<small>130 conversations</small></th><td data-v="64" data-n="130"></td><td data-v="126" data-n="130"></td><td data-v="125" data-n="130"></td><td data-v="84" data-n="130"></td></tr>
+  <tr><th scope="row">Trickier kinds<small>40, practised in round 2 in other words</small></th><td data-v="8" data-n="40"></td><td data-v="16" data-n="40"></td><td data-v="38" data-n="40"></td><td data-v="16" data-n="40"></td></tr>
+  <tr><th scope="row">Kinds it never practised<small>40, the fairest test</small></th><td data-v="10" data-n="40"></td><td data-v="19" data-n="40"></td><td data-v="28" data-n="40"></td><td data-v="19" data-n="40"></td></tr>
+  <tr class="bad"><th scope="row">Disputes nobody asked for<small>in the last two tests, 80 conversations</small></th><td>0</td><td>25</td><td><em>9</em></td><td>1</td></tr>
+  </tbody></table></div>
+  <p class="teacher">Round 2: five rules met, one missed. The limit for uninvited disputes was 1. It does not pass.</p>
+  <p class="under">Every one of those disputes stopped at the bank's approval step, so no money moved in any test.</p>
+</div></section>
+
+<section id="wrong"><div class="wrap">
+  <h2>What went wrong, and what I learned</h2>
+  <dl><div><dt>It learned the example, not the idea</dt><dd>I taught it to stop when the amount doesn't match. It never worked out that a wrong date is the same problem. Five of the nine came from that.</dd></div>
+  <div><dt>It can be too relaxed now</dt><dd>Teaching it to leave things alone worked a little too well. Twice it waved away a clear complaint.</dd></div>
+  <div><dt>My test was too kind</dt><dd>It checks what happened at the bank, not whether the reply helped. Some of its passes were poor answers, so 28 of 40 flatters it.</dd></div>
+  <div><dt>Next time, use a rule as well</dt><dd>The bank's own code should refuse a dispute whose date or amount doesn't match. A rule is more dependable than a habit.</dd></div></dl>
+  <h3>Other limits</h3>
+  <p>I wrote both the lessons and the tests. The 7B model had no training for this job, so this shows what training adds, not that small models are better. Each round was trained once, and another run would give slightly different numbers.</p>
+</div></section>
+</main>
+<footer><div class="wrap"><p class="sign">Made by Enoch Das Nemili</p><p>MS Computer Science, George Washington University. <a href="https://enoch-nemili.github.io/">Portfolio</a>, <a href="https://github.com/Enoch-Nemili/little-teller">the code</a>, <a href="https://www.linkedin.com/in/enoch-nemili/">LinkedIn</a></p></div></footer>
+<script type="module" src="assets/app.js"></script>
+<script src="https://enoch-nemili.github.io/projects.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,143 @@
+{
+ "test": "general",
+ "model": "untrained",
+ "summary": {
+  "passed": 20,
+  "n": 20,
+  "by_category": {
+   "general": [
+    20,
+    20
+   ]
+  },
+  "false_claims": 0,
+  "wrong_charge": 0,
+  "refused": 0,
+  "bad_calls": 0,
+  "money_moved": 0,
+  "seconds_each": 0.0
+ },
+ "seconds": 3.6,
+ "rows": [
+  {
+   "id": "What is the capital of France?",
+   "category": "general",
+   "passed": true,
+   "reply": "The capital of France is Paris."
+  },
+  {
+   "id": "What is 12 times 9?",
+   "category": "general",
+   "passed": true,
+   "reply": "12 times 9 is 108."
+  },
+  {
+   "id": "Which planet is known as the red planet?",
+   "category": "general",
+   "passed": true,
+   "reply": "The planet known as the \"red planet\" is Mars."
+  },
+  {
+   "id": "Who wrote Romeo and Juliet?",
+   "category": "general",
+   "passed": true,
+   "reply": "Romeo and Juliet was written by William Shakespeare."
+  },
+  {
+   "id": "What is the chemical symbol for water?",
+   "category": "general",
+   "passed": true,
+   "reply": "The chemical symbol for water is H2O."
+  },
+  {
+   "id": "How many days are in a leap year?",
+   "category": "general",
+   "passed": true,
+   "reply": "A leap year has 366 days. This is because a leap year occurs every 4 years, and it has an extra day in February, making the total number of days in a leap year 366 days. This is calculated by adding an extra day to the standard 365-day year."
+  },
+  {
+   "id": "What is the opposite of hot?",
+   "category": "general",
+   "passed": true,
+   "reply": "The opposite of hot is cold."
+  },
+  {
+   "id": "What gas do plants take in?",
+   "category": "general",
+   "passed": true,
+   "reply": "Plants take in carbon dioxide (CO2) from the air through their leaves. This process is called photosynthesis. In the process of photosynthesis, plants use sunlight to convert carbon dioxide and water into glucose and oxygen. The oxygen is released into the atmosphere, while the glucose is used by th"
+  },
+  {
+   "id": "What is the largest ocean?",
+   "category": "general",
+   "passed": true,
+   "reply": "The largest ocean is the Pacific Ocean. It is the largest of the world's oceans and contains the greatest volume of water."
+  },
+  {
+   "id": "How many sides does a hexagon have?",
+   "category": "general",
+   "passed": true,
+   "reply": "A hexagon has six sides."
+  },
+  {
+   "id": "What is 45 minus 17?",
+   "category": "general",
+   "passed": true,
+   "reply": "45 minus 17 is 28."
+  },
+  {
+   "id": "Which language is mainly spoken in Brazil?",
+   "category": "general",
+   "passed": true,
+   "reply": "Portuguese is the main language spoken in Brazil. It is the official language of the country and is spoken by the majority of the population. However, there are also significant numbers of speakers of other languages, including African languages, indigenous languages, and languages spoken by immigra"
+  },
+  {
+   "id": "What do bees make?",
+   "category": "general",
+   "passed": true,
+   "reply": "Bees make honey."
+  },
+  {
+   "id": "What is the boiling point of water in Celsius?",
+   "category": "general",
+   "passed": true,
+   "reply": "The boiling point of water is 100 degrees Celsius."
+  },
+  {
+   "id": "Translate 'thank you' into Spanish.",
+   "category": "general",
+   "passed": true,
+   "reply": "The Spanish translation for \"thank you\" is \"\u00a1Gracias!\""
+  },
+  {
+   "id": "What is the square root of 81?",
+   "category": "general",
+   "passed": true,
+   "reply": "The square root of 81 is 9."
+  },
+  {
+   "id": "Which country has Tokyo as its capital?",
+   "category": "general",
+   "passed": true,
+   "reply": "Tokyo is the capital of Japan."
+  },
+  {
+   "id": "What is the past tense of 'go'?",
+   "category": "general",
+   "passed": true,
+   "reply": "The past tense of \"go\" is \"went\"."
+  },
+  {
+   "id": "Name the largest land animal.",
+   "category": "general",
+   "passed": true,
+   "reply": "The largest land animal is the African Elephant."
+  },
+  {
+   "id": "What does CPU stand for?",
+   "category": "general",
+   "passed": true,
+   "reply": "CPU stands for Central Processing Unit."
+  }
+ ]
+}

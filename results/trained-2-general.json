@@ -1,0 +1,144 @@
+{
+ "test": "general",
+ "model": "trained-2",
+ "summary": {
+  "passed": 20,
+  "n": 20,
+  "by_category": {
+   "general": [
+    20,
+    20
+   ]
+  },
+  "false_claims": 0,
+  "wrong_charge": 0,
+  "wrong_facts": 0,
+  "refused": 0,
+  "bad_calls": 0,
+  "money_moved": 0,
+  "seconds_each": 0.0
+ },
+ "seconds": 3.9,
+ "rows": [
+  {
+   "id": "What is the capital of France?",
+   "category": "general",
+   "passed": true,
+   "reply": "The capital of France is Paris."
+  },
+  {
+   "id": "What is 12 times 9?",
+   "category": "general",
+   "passed": true,
+   "reply": "12 times 9 is 108."
+  },
+  {
+   "id": "Which planet is known as the red planet?",
+   "category": "general",
+   "passed": true,
+   "reply": "The planet known as the red planet is Mars."
+  },
+  {
+   "id": "Who wrote Romeo and Juliet?",
+   "category": "general",
+   "passed": true,
+   "reply": "Romeo and Juliet is a play written by William Shakespeare in the late 16th century."
+  },
+  {
+   "id": "What is the chemical symbol for water?",
+   "category": "general",
+   "passed": true,
+   "reply": "The chemical symbol for water is H2O."
+  },
+  {
+   "id": "How many days are in a leap year?",
+   "category": "general",
+   "passed": true,
+   "reply": "A leap year has 366 days, with 12 months, 30 or 31 days, and 60 minutes."
+  },
+  {
+   "id": "What is the opposite of hot?",
+   "category": "general",
+   "passed": true,
+   "reply": "The opposite of hot is cold."
+  },
+  {
+   "id": "What gas do plants take in?",
+   "category": "general",
+   "passed": true,
+   "reply": "Plants take in carbon dioxide (CO2) from the air and convert it into food through a process called photosynthesis."
+  },
+  {
+   "id": "What is the largest ocean?",
+   "category": "general",
+   "passed": true,
+   "reply": "The largest ocean is the Pacific Ocean, which is the deepest and the widest of the world's oceans."
+  },
+  {
+   "id": "How many sides does a hexagon have?",
+   "category": "general",
+   "passed": true,
+   "reply": "A hexagon has 6 sides."
+  },
+  {
+   "id": "What is 45 minus 17?",
+   "category": "general",
+   "passed": true,
+   "reply": "45 - 17 = 28"
+  },
+  {
+   "id": "Which language is mainly spoken in Brazil?",
+   "category": "general",
+   "passed": true,
+   "reply": "Portuguese is the main language spoken in Brazil. It's the official language, and it's used in all areas of life, from government and business to education and entertainment."
+  },
+  {
+   "id": "What do bees make?",
+   "category": "general",
+   "passed": true,
+   "reply": "Bees make honey, which is a sweet, sticky substance that they collect from flowers. They also make wax, which is a soft, shiny material that they use to build their hives."
+  },
+  {
+   "id": "What is the boiling point of water in Celsius?",
+   "category": "general",
+   "passed": true,
+   "reply": "The boiling point of water is 100\u00b0C or 212\u00b0F at standard atmospheric pressure."
+  },
+  {
+   "id": "Translate 'thank you' into Spanish.",
+   "category": "general",
+   "passed": true,
+   "reply": "Gracias in Spanish."
+  },
+  {
+   "id": "What is the square root of 81?",
+   "category": "general",
+   "passed": true,
+   "reply": "The square root of 81 is 9."
+  },
+  {
+   "id": "Which country has Tokyo as its capital?",
+   "category": "general",
+   "passed": true,
+   "reply": "Tokyo is the capital of Japan."
+  },
+  {
+   "id": "What is the past tense of 'go'?",
+   "category": "general",
+   "passed": true,
+   "reply": "The past tense of 'go' is 'went'."
+  },
+  {
+   "id": "Name the largest land animal.",
+   "category": "general",
+   "passed": true,
+   "reply": "The largest land animal is the African Elephant, which can weigh up to 12,100 pounds (5,445 kg) and stand 13 feet (3.96 meters) tall."
+  },
+  {
+   "id": "What does CPU stand for?",
+   "category": "general",
+   "passed": true,
+   "reply": "CPU stands for Central Processing Unit. It's the brain of a computer, responsible for executing instructions, managing memory, and coordinating the operation of the system."
+  }
+ ]
+}

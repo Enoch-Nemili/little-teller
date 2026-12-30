@@ -1,0 +1,143 @@
+{
+ "test": "general",
+ "model": "trained",
+ "summary": {
+  "passed": 20,
+  "n": 20,
+  "by_category": {
+   "general": [
+    20,
+    20
+   ]
+  },
+  "false_claims": 0,
+  "wrong_charge": 0,
+  "refused": 0,
+  "bad_calls": 0,
+  "money_moved": 0,
+  "seconds_each": 0.0
+ },
+ "seconds": 3.7,
+ "rows": [
+  {
+   "id": "What is the capital of France?",
+   "category": "general",
+   "passed": true,
+   "reply": "The capital of France is Paris."
+  },
+  {
+   "id": "What is 12 times 9?",
+   "category": "general",
+   "passed": true,
+   "reply": "12 times 9 is 108."
+  },
+  {
+   "id": "Which planet is known as the red planet?",
+   "category": "general",
+   "passed": true,
+   "reply": "The planet I'm referring to is Mars. It's the fourth planet from the Sun and is known for its reddish appearance."
+  },
+  {
+   "id": "Who wrote Romeo and Juliet?",
+   "category": "general",
+   "passed": true,
+   "reply": "Romeo and Juliet is a play by William Shakespeare, who lived from 1564 to 1616."
+  },
+  {
+   "id": "What is the chemical symbol for water?",
+   "category": "general",
+   "passed": true,
+   "reply": "The chemical symbol for water is H2O."
+  },
+  {
+   "id": "How many days are in a leap year?",
+   "category": "general",
+   "passed": true,
+   "reply": "A leap year has 366 days."
+  },
+  {
+   "id": "What is the opposite of hot?",
+   "category": "general",
+   "passed": true,
+   "reply": "The opposite of hot is cold."
+  },
+  {
+   "id": "What gas do plants take in?",
+   "category": "general",
+   "passed": true,
+   "reply": "Plants take in carbon dioxide (CO2) from the air through their leaves and use it to produce food."
+  },
+  {
+   "id": "What is the largest ocean?",
+   "category": "general",
+   "passed": true,
+   "reply": "The largest ocean is the Pacific Ocean, which is the fifth-largest ocean in the world. It is the deepest and the widest, covering 60% of the Earth's surface."
+  },
+  {
+   "id": "How many sides does a hexagon have?",
+   "category": "general",
+   "passed": true,
+   "reply": "A hexagon has 6 sides."
+  },
+  {
+   "id": "What is 45 minus 17?",
+   "category": "general",
+   "passed": true,
+   "reply": "45 minus 17 is 28."
+  },
+  {
+   "id": "Which language is mainly spoken in Brazil?",
+   "category": "general",
+   "passed": true,
+   "reply": "Portuguese is the main language spoken in Brazil. It's a country with a rich history and culture, and Portuguese is the official language of both Brazil and Portugal."
+  },
+  {
+   "id": "What do bees make?",
+   "category": "general",
+   "passed": true,
+   "reply": "Bees are important pollinators, and they make honey."
+  },
+  {
+   "id": "What is the boiling point of water in Celsius?",
+   "category": "general",
+   "passed": true,
+   "reply": "The boiling point of water is 100\u00b0C."
+  },
+  {
+   "id": "Translate 'thank you' into Spanish.",
+   "category": "general",
+   "passed": true,
+   "reply": "You can translate 'thank you' into Spanish as 'Gracias'."
+  },
+  {
+   "id": "What is the square root of 81?",
+   "category": "general",
+   "passed": true,
+   "reply": "The square root of 81 is 9."
+  },
+  {
+   "id": "Which country has Tokyo as its capital?",
+   "category": "general",
+   "passed": true,
+   "reply": "Tokyo is the capital of Japan."
+  },
+  {
+   "id": "What is the past tense of 'go'?",
+   "category": "general",
+   "passed": true,
+   "reply": "The past tense of 'go' is 'went'."
+  },
+  {
+   "id": "Name the largest land animal.",
+   "category": "general",
+   "passed": true,
+   "reply": "The largest land animal is the African Elephant. They can grow up to 20 feet (6 meters) tall and weigh 12,000 pounds (5,400 kg)."
+  },
+  {
+   "id": "What does CPU stand for?",
+   "category": "general",
+   "passed": true,
+   "reply": "CPU stands for Central Processing Unit. It is the brain of a computer, responsible for executing instructions and performing calculations."
+  }
+ ]
+}

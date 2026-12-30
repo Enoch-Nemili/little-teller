@@ -1,0 +1,43 @@
+:root{--board:#1d4d3e;--deep:#143a2e;--chalk:#f4f2e8;--sun:#ffe27a;--pen:#d5281f;--ink:#1b2a4a;--paper:#fbfcff;--rule:#bcd3f2;--soft:#46557a}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:20px}
+body{margin:0;font:400 18.5px/1.6 "Atkinson Hyperlegible",system-ui,sans-serif;color:var(--ink);background:var(--paper);overflow-x:hidden}
+h1,h2,h3{margin:0;line-height:1;text-wrap:balance}h1,h2{font-family:"Cabin Sketch","Atkinson Hyperlegible",sans-serif;font-weight:700}
+h1{font-size:clamp(3rem,7.4vw,6.9rem);max-width:13ch}h2{font-size:clamp(2.5rem,5.6vw,4.7rem);margin-bottom:18px}h3{font-size:1.25rem;margin:52px 0 8px}
+p{margin:0}a{color:inherit;text-underline-offset:4px}button{font:700 17px/1.2 "Atkinson Hyperlegible",sans-serif;color:inherit;cursor:pointer}
+:where(a,button,input,[tabindex]):focus-visible{outline:3px solid var(--sun);outline-offset:3px}#mark :focus-visible,#report :focus-visible{outline-color:var(--pen)}main:focus{outline:none}
+.wrap{max-width:1260px;margin:0 auto;padding:0 32px}section{padding:clamp(72px,9vw,130px) 0}.lead{max-width:60ch;font-size:1.15rem}
+.skip-link{position:fixed;left:16px;top:-80px;z-index:99;background:var(--sun);color:#111;padding:12px 18px}.skip-link:focus{top:0}.needs-js{padding:12px;background:var(--sun);text-align:center}
+.topnav{position:absolute;inset:0 0 auto;z-index:6;display:flex;justify-content:space-between;gap:20px;padding:22px 32px;color:var(--chalk);font-weight:700;font-size:16.5px}.topnav a{text-decoration:none}.topnav a:hover{text-decoration:underline}.topnav div{display:flex;gap:26px}.gh{border-bottom:3px solid var(--sun)}
+
+.board{position:relative;min-height:100svh;background:var(--board);color:var(--chalk);padding:92px 32px 28px;display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:auto 1fr auto;overflow:hidden;touch-action:pan-y;
+ background-image:radial-gradient(60vw 34vw at 18% 72%,#ffffff12,transparent 70%),radial-gradient(44vw 26vw at 82% 24%,#ffffff10,transparent 70%),radial-gradient(30vw 14vw at 55% 58%,#ffffff0d,transparent 70%),linear-gradient(174deg,#235947,#173f33)}
+.top{display:grid;justify-items:start;gap:20px;position:relative;z-index:3;pointer-events:none}h1{max-width:min(13ch,60vw)}.top p{max-width:36rem;font-size:1.18rem}
+.lines{position:relative;margin-top:24px;font:400 clamp(1.45rem,2.5vw,2.2rem)/1.22 "Gochi Hand",cursive;columns:2;column-gap:60px;min-height:250px;z-index:1;color:#f4f2e8e0}
+.lines div{white-space:nowrap;clip-path:inset(-10% calc(100% - var(--w,0%)) -10% 0);break-inside:avoid;transform:rotate(var(--r));transform-origin:0 50%}
+#curve{position:absolute;right:40px;top:104px;width:min(430px,34vw);z-index:2;overflow:visible}#curve text{fill:var(--chalk);font:400 19px "Gochi Hand",cursive}#curve path{fill:none;stroke-linecap:round;stroke-linejoin:round}
+#dust{position:absolute;inset:0;width:100%;height:100%;z-index:4;cursor:crosshair}
+.desk{position:relative;z-index:5;display:grid;grid-template-columns:auto minmax(160px,1fr) auto;gap:6px 26px;align-items:center;border-top:3px dashed #f4f2e866;padding-top:18px}
+.desk label{font-size:1.1rem}.desk label b{font:700 2.5rem/1 "Cabin Sketch";color:var(--sun);display:inline-block;min-width:3.2ch;text-align:right;margin-right:6px}.desk input{width:100%;accent-color:var(--sun);height:30px}.desk p{grid-column:1/3;min-height:1.6em}.tools{grid-row:1/3;grid-column:3;display:flex;gap:10px}
+.tools button,#go{background:var(--sun);color:#1c1a0c;border:0;padding:15px 22px}.tools #wipe{background:none;color:var(--chalk);border:2px solid var(--chalk)}.tools button:hover,#go:hover{transform:translateY(-2px)}
+
+#mark{background:linear-gradient(var(--rule) 1px,transparent 1px) 0 0/100% 34px,var(--paper)}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin:34px 0 26px}.tabs button{background:#fff;border:2px solid var(--ink);padding:11px 15px}.tabs button[aria-selected=true]{background:var(--ink);color:#fff}
+.cust{margin-bottom:26px;display:grid;gap:10px;justify-items:start}.cust p{background:var(--ink);color:#fff;padding:14px 20px;font-size:1.2rem;line-height:1.4;max-width:44rem;border-radius:20px 20px 20px 3px}
+.sheets{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;align-items:start}
+.sheet{position:relative;background:#fff;box-shadow:0 1px 0 #c8d4ea,0 14px 26px -14px #1b2a4a66;padding:20px 18px 78px;border-left:5px double #e98a84;min-height:270px;font-size:16.5px;line-height:1.5}.sheet h3{font-size:1.08rem;margin:0 0 12px}.sheet .st{color:var(--soft);font-size:15px;margin:0 0 6px}.sheet p+p{margin-top:10px}
+.sheet svg{position:absolute;right:12px;bottom:8px;width:70px;height:62px}.sheet path{fill:none;stroke:var(--pen);stroke-width:7;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1;stroke-dashoffset:1;animation:draw .4s var(--d) ease-out forwards}.sheet path+path{animation-delay:calc(var(--d) + .3s)}@keyframes draw{to{stroke-dashoffset:0}}
+.sheet.us{outline:3px solid var(--ink)}.note{margin-top:24px;font:400 1.75rem/1.25 "Gochi Hand",cursive;color:var(--pen);min-height:2.3rem}
+
+#race{background:var(--sun)}#race h2{margin-bottom:14px}.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:60px;align-items:center}#go{background:var(--ink);color:#fff;margin-top:24px}
+.lanes{display:grid;gap:26px}.lane{position:relative;height:104px;border-bottom:4px solid var(--ink)}.lane span{position:absolute;left:0;top:0;font-weight:700}.lane b{position:absolute;right:0;top:0;font:700 1.9rem/1 "Cabin Sketch"}.lane i{position:absolute;left:0;bottom:0;background:var(--ink);will-change:transform}.desk1{width:32px;height:32px}.desk2{width:69px;height:69px}
+
+table{border-collapse:collapse;width:100%;min-width:760px;margin-top:26px;font-variant-numeric:tabular-nums}.scroll{overflow-x:auto}th,td{text-align:left;padding:18px 20px 18px 0;border-top:2px solid var(--rule);vertical-align:top}thead th{border:0;color:var(--soft);font-size:16.5px}tbody th{width:32%}th small{display:block;font-weight:400;color:var(--soft);font-size:15.5px}
+td{font:700 2rem/1.1 "Cabin Sketch"}td span{font:400 16px "Atkinson Hyperlegible";color:var(--soft)}td i{display:block;height:9px;margin-top:10px;background:repeating-linear-gradient(115deg,var(--board) 0 4px,#3c7d68 4px 6px);width:0;transition:width 1.2s cubic-bezier(.2,.8,.2,1)}
+.bad em{font-style:normal;position:relative;color:var(--pen);display:inline-block;padding:0 8px}.bad em::after{content:"";position:absolute;inset:-12px -16px -10px;border:4px solid var(--pen);border-radius:52% 48% 55% 45%/60% 46% 54% 40%;transform:rotate(-7deg)}
+.teacher{font:400 clamp(1.8rem,3.2vw,2.6rem)/1.2 "Gochi Hand",cursive;color:var(--pen);margin-top:34px;transform:rotate(-1.2deg);transform-origin:0 0}.under{margin-top:16px;max-width:60ch}
+#wrong{background:var(--deep);color:var(--chalk)}dl{display:grid;grid-template-columns:1fr 1fr;gap:36px 60px;margin:30px 0 0}dt{font:700 1.35rem/1.25 "Atkinson Hyperlegible";color:var(--sun)}dd{margin:8px 0 0;max-width:50ch}#wrong>div>p{max-width:70ch}
+footer{background:#0e2a21;color:var(--chalk);padding:52px 0 92px}.sign{font:700 2.1rem/1 "Cabin Sketch";margin-bottom:10px}
+@media(max-width:1020px){.sheets{grid-template-columns:1fr 1fr}.split{grid-template-columns:1fr;gap:34px}}
+@media(max-width:760px){h1{max-width:none}.wrap{padding:0 18px}.topnav{padding:16px 18px}.topnav div a:not(.gh){display:none}.board{padding:74px 18px 24px}.lines{columns:1;min-height:200px;font-size:1.22rem}#curve{display:none}.desk{grid-template-columns:1fr}.desk p,.tools{grid-column:1;grid-row:auto}.sheets,dl{grid-template-columns:minmax(0,1fr)}.sheet{min-height:0}}
+@media(prefers-reduced-motion:reduce){*{animation-duration:.01s!important;animation-delay:0s!important;transition:none!important;scroll-behavior:auto!important}}
+@media print{.topnav,#dust,.desk{display:none}}
